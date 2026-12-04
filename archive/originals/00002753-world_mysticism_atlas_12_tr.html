@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dünya Mistisizm Atlası – 12 Gelenek</title>
+<style>
+:root {
+  --bg:#020617; --card:#020617; --accent:#fbbf24; --accent-soft:rgba(251,191,36,0.18);
+  --accent-strong:#f59e0b; --fg:#f9fafc; --muted:#9ca3af; --border-subtle:rgba(148,163,184,0.4);
+  --chip-bg:rgba(15,23,42,0.95); --chip-border:rgba(148,163,184,0.7);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  background:radial-gradient(circle at top,#111827 0,#020617 52%,#000 100%);
+  color:var(--fg);font-family:system-ui,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
+  line-height:1.6;-webkit-font-smoothing:antialiased;padding:1.1rem 0 1.5rem;
+}
+.page{max-width:1140px;margin:0 auto;padding:0 1.1rem;}
+header{
+  position:sticky;top:0;z-index:40;
+  backdrop-filter:blur(18px);
+  background:linear-gradient(to bottom,rgba(15,23,42,0.98),rgba(15,23,42,0.9),transparent);
+  border-bottom:1px solid rgba(30,64,175,0.7);
+  margin-bottom:1rem;
+}
+.header-inner{
+  max-width:1140px;margin:0 auto;
+  padding:0.8rem 1.1rem 0.65rem;
+  display:flex;align-items:center;justify-content:space-between;gap:0.8rem;
+}
+.brand{display:flex;align-items:center;gap:0.75rem;}
+.brand-icon{
+  width:32px;height:32px;border-radius:999px;
+  border:1px solid rgba(248,250,252,0.3);
+  display:inline-flex;align-items:center;justify-content:center;
+  background:
+    radial-gradient(circle at 0 0,#22c55e,transparent 65%),
+    radial-gradient(circle at 100% 0,#38bdf8,transparent 70%),
+    radial-gradient(circle at 50% 110%,#a855f7,transparent 70%);
+  box-shadow:0 0 24px rgba(251,191,36,0.8);
+  font-size:0.9rem;font-weight:700;color:#020617;
+}
+.brand-title{font-size:0.98rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;}
+.brand-sub{font-size:0.7rem;color:var(--muted);}
+.tagline{font-size:0.7rem;color:var(--muted);max-width:340px;text-align:right;}
+.tagline span{
+  display:inline-flex;align-items:center;gap:0.25rem;
+  padding:0.15rem 0.55rem;border-radius:999px;
+  border:1px solid rgba(148,163,184,0.5);
+  background:radial-gradient(circle at 0 0,rgba(248,250,252,0.08),transparent 70%);
+  font-size:0.68rem;letter-spacing:0.08em;text-transform:uppercase;
+  margin-bottom:0.25rem;
+}
+@media(max-width:768px){.tagline{display:none;}}
+
+.hero{margin-bottom:1.2rem;}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1.1fr);
+  gap:1.4rem;align-items:center;
+}
+@media(max-width:768px){.hero-grid{grid-template-columns:1fr;}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:0.35rem;
+  padding:0.14rem 0.6rem;border-radius:999px;
+  font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--accent);
+  border:1px solid rgba(251,191,36,0.45);background:var(--accent-soft);
+  margin-bottom:0.85rem;
+}
+.eyebrow-dot{
+  width:7px;height:7px;border-radius:999px;
+  background:radial-gradient(circle,#fbbf24 0,#eab308 45%,transparent 75%);
+  box-shadow:0 0 10px rgba(251,191,36,0.9);
+}
+.hero-title{
+  font-size:clamp(1.9rem,4.1vw,2.5rem);
+  font-weight:700;line-height:1.2;margin-bottom:0.55rem;
+}
+.hero-title span.core{
+  background:linear-gradient(to right,#22c55e,#38bdf8,#a855f7,#f97316);
+  -webkit-background-clip:text;color:transparent;
+}
+.hero-subtitle{font-size:0.9rem;color:var(--muted);max-width:40rem;margin-bottom:0.8rem;}
+.hero-subtitle strong{color:#e5e7eb;}
+.hero-note{
+  font-size:0.78rem;color:var(--muted);
+  border-left:2px solid rgba(148,163,184,0.7);
+  padding-left:0.65rem;
+}
+.hero-note strong{color:#e5e7eb;}
+
+.map-card{
+  border-radius:20px;border:1px solid rgba(37,99,235,0.7);
+  background:
+    radial-gradient(circle at 0 0,rgba(56,189,248,0.24),transparent 60%),
+    radial-gradient(circle at 100% 0,rgba(168,85,247,0.2),transparent 65%),
+    linear-gradient(to bottom,#020617,#020617 50%,#020617);
+  padding:0.95rem;box-shadow:0 18px 40px rgba(15,23,42,1);
+}
+.map-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;}
+.map-title{font-size:0.9rem;font-weight:600;}
+.map-chip{
+  font-size:0.7rem;padding:0.14rem 0.55rem;border-radius:999px;
+  border:1px solid rgba(148,163,184,0.7);
+  background:rgba(15,23,42,0.98);
+}
+.map-body{
+  border-radius:16px;border:1px dashed rgba(148,163,184,0.7);
+  padding:0.8rem;background:rgba(15,23,42,0.95);
+  font-size:0.78rem;color:var(--muted);
+}
+.map-bands{display:flex;flex-wrap:wrap;gap:0.35rem;margin-top:0.5rem;}
+.band{
+  font-size:0.7rem;padding:0.16rem 0.45rem;border-radius:999px;
+  border:1px solid rgba(148,163,184,0.6);
+  background:rgba(15,23,42,0.98);color:#e5e7eb;
+}
+
+.section-header{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:0.75rem;
+  margin-bottom:0.85rem;border-top:1px solid rgba(15,23,42,0.9);
+  padding-top:0.8rem;
+}
+.section-title{font-size:0.98rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;}
+.section-kicker{font-size:0.75rem;color:var(--muted);max-width:420px;text-align:right;}
+@media(max-width:768px){.section-header{flex-direction:column;align-items:flex-start;}.section-kicker{text-align:left;}}
+
+.card{
+  border-radius:16px;border:1px solid var(--border-subtle);
+  background:radial-gradient(circle at top,rgba(15,23,42,0.92),rgba(2,6,23,0.98));
+  padding:0.8rem 0.9rem 0.85rem;
+  box-shadow:0 16px 38px rgba(15,23,42,0.95);
+  font-size:0.78rem;
+}
+.card-title{font-size:0.86rem;font-weight:600;margin-bottom:0.3rem;}
+.card-sub{font-size:0.74rem;color:var(--muted);margin-bottom:0.45rem;}
+
+.grid-3x4{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:0.8rem;
+}
+@media(max-width:1040px){
+  .grid-3x4{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media(max-width:780px){
+  .grid-3x4{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:520px){
+  .grid-3x4{grid-template-columns:minmax(0,1fr);}
+}
+
+.table-wrap{overflow-x:auto;margin-top:0.4rem;}
+table{
+  width:100%;border-collapse:collapse;font-size:0.75rem;
+  min-width:720px;
+}
+th,td{padding:0.3rem 0.4rem;text-align:left;}
+th{
+  font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;
+  color:var(--muted);
+  border-bottom:1px solid rgba(55,65,81,0.9);
+}
+tr:nth-child(even){background-color:rgba(15,23,42,0.72);}
+tr:nth-child(odd){background-color:rgba(15,23,42,0.4);}
+td:first-child{font-weight:500;}
+
+.highlight{color:var(--accent-strong);}
+footer{
+  margin-top:0.6rem;border-top:1px solid rgba(15,23,42,0.9);
+  padding-top:0.8rem;font-size:0.7rem;color:var(--muted);text-align:center;
+}
+footer span{color:#e5e7eb;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-icon">DM</div>
+      <div>
+        <div class="brand-title">Dünya Mistisizm Atlası</div>
+        <div class="brand-sub">Dünyanın dört yanından 12 içsel arayış damarı</div>
+      </div>
+    </div>
+    <div class="tagline">
+      <span>Küresel Katman</span>
+      Diğer atlaslarınla aynı genişlikte, aynı karanlık temada, büyük resmi gösteren küresel bir harita.
+    </div>
+  </div>
+</header>
+
+<main class="page">
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Dünya Mistisizm Haritası – 12 Gelenek
+      </div>
+      <h1 class="hero-title">
+        <span class="core">Tek Susuzluk, On İki Yol</span><br/>
+        Hindu, Budist, Taoist, Maya, İnka, Sibirya Tengri ve ötesi
+      </h1>
+      <p class="hero-subtitle">
+        Bu atlas, <strong>on iki büyük mistik geleneği</strong> aynı yapısal çerçeve içinde gösterir.
+        “Hepsi aynıdır” demek için değil, her birinin aynı sorulara
+        <strong>farklı kutsal dillerle</strong> nasıl cevap verdiğini görmek için tasarlandı.
+      </p>
+      <p class="hero-note">
+        <strong>Okuma anahtarı:</strong>
+        Bu dosyayı, <span class="highlight">Peygamberler · Sufizm · Sufizm Kökenler · Karşılaştırmalı Mistisizm</span>
+        atlaslarınla birlikte düşünebileceğin küresel bir “üst harita” gibi okuyabilirsin.
+      </p>
+    </div>
+
+    <aside class="map-card">
+      <div class="map-header">
+        <div class="map-title">Bu atlasın eksenleri</div>
+        <div class="map-chip">Coğrafya · Zaman · Çekirdek İmge · Pratik</div>
+      </div>
+      <div class="map-body">
+        <p>Her gelenek dört sabit soru üzerinden özetleniyor:</p>
+        <div class="map-bands">
+          <div class="band"><strong>Nerede?</strong> Ana bölge / kültür.</div>
+          <div class="band"><strong>Ne zaman?</strong> Yaklaşık ortaya çıkış / kristalleşme dönemi.</div>
+          <div class="band"><strong>Çekirdek imge?</strong> Merkez metafor veya simge.</div>
+          <div class="band"><strong>İnsan ne yapıyor?</strong> Tipik içsel pratikler.</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2 class="section-title">1. Anlık Bakış – 12 Geleneklik Grid</h2>
+    <p class="section-kicker">
+      Her bir geleneğin “öz kartı”: köken, imge ve pratikleri bir bakışta görebil.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-3x4">
+      <div>
+        <h3 class="card-title">Sufizm (İslam)</h3>
+        <p class="card-sub">Kalbin cilalanıp ilahi ışığı yansıtması.</p>
+        <ul>
+          <li>Bölgeler: Orta Doğu, Anadolu, Güney Asya, Afrika</li>
+          <li>Pratikler: zikir, sohbet, hizmet, şiir, sema</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Kabala (Yahudi)</h3>
+        <p class="card-sub">Sefirot ağacı ve ilahi akış.</p>
+        <ul>
+          <li>Bölgeler: Avrupa, Orta Doğu, daha sonra küresel</li>
+          <li>Pratikler: metin tefekkürü, harf–isim permütasyonları, niyet</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Hristiyan Mistisizmi</h3>
+        <p class="card-sub">İsa ile sevgi yoluyla birlik.</p>
+        <ul>
+          <li>Bölgeler: Akdeniz, Avrupa, küresel</li>
+          <li>Pratikler: içsel dua, sakramentler, susuş, riyazet</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Zerdüşt Işık Mistisizmi</h3>
+        <p class="card-sub">Ateş ve ışık, hakikatin sembolü.</p>
+        <ul>
+          <li>Bölgeler: Antik / modern İran, diaspora</li>
+          <li>Pratikler: ateş ritüeli, ahlaki disiplin, saflık</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="card-title">Hindu Bhakti & Vedanta</h3>
+        <p class="card-sub">Sevgili Tanrı ve advaitya (ikiliksizlik).</p>
+        <ul>
+          <li>Bölgeler: Hindistan, Güney Asya</li>
+          <li>Pratikler: mantra, kirtan, meditasyon, guru hattı</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Budist Mahayana/Vajrayana</h3>
+        <p class="card-sub">Boşluk, şefkat ve berrak zihin.</p>
+        <ul>
+          <li>Bölgeler: Tibet, Himalaya, Doğu Asya</li>
+          <li>Pratikler: meditasyon, mantra, mandala görselleştirme</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Taoist İç Simya</h3>
+        <p class="card-sub">Dao ile akış ve qi arınması.</p>
+        <ul>
+          <li>Bölgeler: Çin, Doğu Asya</li>
+          <li>Pratikler: nefes, enerji çalışması, dinginlik, beden disiplini</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Sibirya Tengriciliği & Şamanizm</h3>
+        <p class="card-sub">Gök Tanrı ve ruhlar arası yolculuk.</p>
+        <ul>
+          <li>Bölgeler: Orta Asya, Sibirya bozkırları</li>
+          <li>Pratikler: davul, trans, hayvan–ruh rehberliği, kam ayini</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="card-title">Maya Mistisizmi</h3>
+        <p class="card-sub">Zaman takvimleri ve kozmik çevrimler.</p>
+        <ul>
+          <li>Bölgeler: Orta Amerika (Yucatán, Guatemala vb.)</li>
+          <li>Pratikler: takvimsel ritüel, mabet ayinleri, vizyoner deneyimler</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">İnka / And Mistisizmi</h3>
+        <p class="card-sub">Dağ ruhları (apu) ve Pachamama.</p>
+        <ul>
+          <li>Bölgeler: And Dağları, Peru, Bolivya</li>
+          <li>Pratikler: sunu törenleri, dağ ziyaretleri, kolektif ritüeller</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Hermetik / Batı Ezoterizmi</h3>
+        <p class="card-sub">“Yukarı nasılsa aşağı da öyle”.</p>
+        <ul>
+          <li>Bölgeler: Akdeniz, Avrupa, modern Batı</li>
+          <li>Pratikler: simgesel okuma, ritüel, simya imgelem</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Yerli / Kabile Vizyon Gelenekleri</h3>
+        <p class="card-sub">Vizyon, toprak ve ataların varlığı.</p>
+        <ul>
+          <li>Bölgeler: Amerika, Afrika, Okyanusya vb.</li>
+          <li>Pratikler: oruç, yalnız çekilme, ter çadırı, dairesel dans</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2 class="section-title">2. Yapısal Karşılaştırma – Coğrafya, Zaman, İmge, Pratik</h2>
+    <p class="section-kicker">
+      Aynı format: tek tablo içinde 12 geleneğin nerede, ne zaman, hangi imgeyle ve nasıl yaşandığını gör.
+    </p>
+  </div>
+  <article class="card">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Gelenek</th>
+            <th>Ana Bölge</th>
+            <th>Yaklaşık Dönem</th>
+            <th>Çekirdek İmge</th>
+            <th>Tipik Pratikler</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sufizm</td>
+            <td>Orta Doğu, İslam coğrafyası</td>
+            <td>8–12. yy (klasik)</td>
+            <td>Cilalanmış kalp, ilahi nur</td>
+            <td>Zikir, sohbet, sema, hizmet, şiir</td>
+          </tr>
+          <tr>
+            <td>Kabala</td>
+            <td>Avrupa, Orta Doğu</td>
+            <td>12–16. yy (klasik)</td>
+            <td>Sefirot ağacı, ilahi tezahür</td>
+            <td>Metin tefekkürü, simgesel okuma, niyet</td>
+          </tr>
+          <tr>
+            <td>Hristiyan Mistisizmi</td>
+            <td>Akdeniz, Avrupa</td>
+            <td>3. yy’dan itibaren</td>
+            <td>İsa ile sevgi birliği</td>
+            <td>Kontemplasyon, sakramentler, riyazet</td>
+          </tr>
+          <tr>
+            <td>Zerdüşt Mistisizmi</td>
+            <td>Pers / İran</td>
+            <td>MÖ 2. binyıl ve sonrası</td>
+            <td>Işık–karanlık, ateş ocağı</td>
+            <td>Ateş ayini, ahlaki saflık, doğruluk</td>
+          </tr>
+          <tr>
+            <td>Hindu Bhakti & Vedanta</td>
+            <td>Hint altkıtası</td>
+            <td>MÖ 1. binyıl ve sonrası</td>
+            <td>Sevgili Tanrı, benlik–Tanrı birliği</td>
+            <td>Mantra, bhajan/kirtan, meditasyon, hac</td>
+          </tr>
+          <tr>
+            <td>Budist Mahayana/Vajrayana</td>
+            <td>Himalaya, Doğu Asya</td>
+            <td>MS 1. binyıl ve sonrası</td>
+            <td>Boşluk, berrak zihin, bodhisattva</td>
+            <td>Meditasyon, mantra, mandala, guru yoga</td>
+          </tr>
+          <tr>
+            <td>Taoist İç Simya</td>
+            <td>Çin, Doğu Asya</td>
+            <td>Antik dönem, geç antik</td>
+            <td>Dao akışı, qi arınması</td>
+            <td>Nefes, qi çalışması, dinginlik, diyet</td>
+          </tr>
+          <tr>
+            <td>Sibirya Tengriciliği</td>
+            <td>Sibirya, Orta Asya</td>
+            <td>Ön-tarihsel kökler</td>
+            <td>Gök Tanrı, dünya ağacı, ruh yolculuğu</td>
+            <td>Davul, trans, şamanik iyileştirme</td>
+          </tr>
+          <tr>
+            <td>Maya Mistisizmi</td>
+            <td>Orta Amerika</td>
+            <td>Antik dönem</td>
+            <td>Kozmik takvim, döngüsel zaman</td>
+            <td>Takvim ritüeli, mabet törenleri, vizyon</td>
+          </tr>
+          <tr>
+            <td>İnka / And Mistisizmi</td>
+            <td>And Dağları</td>
+            <td>Geç antik / erken modern</td>
+            <td>Dağ ruhu (apu), yer ana (Pachamama)</td>
+            <td>Sunu, dağ ziyaretleri, kolektif ritüeller</td>
+          </tr>
+          <tr>
+            <td>Hermetik / Batı Ezoterizmi</td>
+            <td>Akdeniz, Avrupa</td>
+            <td>Geç antik, Rönesans canlanmaları</td>
+            <td>“Yukarı nasılsa aşağı da öyle”</td>
+            <td>Simya, büyüsel-simgesel ritüel, meditasyon</td>
+          </tr>
+          <tr>
+            <td>Yerli Vizyon Gelenekleri</td>
+            <td>Amerikalar, Afrika, Okyanusya</td>
+            <td>Ön-tarihsel, sözlü gelenek</td>
+            <td>Vizyon, toprak ve atalar</td>
+            <td>Vizyon arayışı, oruç, ter çadırı, dans</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2 class="section-title">3. Diğer Atlaslarla Hizalama</h2>
+    <p class="section-kicker">
+      Aynı genişlik, aynı tema, aynı “kart + tablo” mantığı: zihninde hep aynı koordinat sistemini koruyabil.
+    </p>
+  </div>
+  <article class="card">
+    <p>
+      Bu <strong>Dünya Mistisizm Atlası – 12 Gelenek</strong>, senin mevcut setine şöyle oturuyor:
+    </p>
+    <ul>
+      <li><strong>Dikey zoom:</strong> Peygamberler Atlası → Sufizm Atlası → Sufizm Kökenler Atlası (Abrahamik eksen).</li>
+      <li><strong>Yatay zoom:</strong> Bu dosya ile Hindu, Budist, Taoist, Maya, İnka, Sibirya Tengri,
+        Hermetik ve Yerli vizyon geleneklerine doğru açılma.</li>
+    </ul>
+    <p style="margin-top:0.45rem;">
+      Teknik olarak: aynı <strong>max-width (1140px)</strong>, aynı <strong>karanlık tema</strong>,
+      aynı <strong>başlık–kart–tablo hiyerarşisi</strong> kullanıldı; böylece dosyalar arasında
+      geçiş yaparken görsel ve kavramsal uyum bozulmuyor.
+    </p>
+  </article>
+</section>
+
+</main>
+
+<footer>
+  Dünya Mistisizm Atlası · <span>Aynı susuzluk, on iki farklı içsel dil</span>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,497 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>World Mysticism Atlas – Twelve Traditions</title>
+<style>
+:root {
+  --bg:#020617; --card:#020617; --accent:#fbbf24; --accent-soft:rgba(251,191,36,0.18);
+  --accent-strong:#f59e0b; --fg:#f9fafb; --muted:#9ca3af; --border-subtle:rgba(148,163,184,0.4);
+  --chip-bg:rgba(15,23,42,0.95); --chip-border:rgba(148,163,184,0.7);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  background:radial-gradient(circle at top,#111827 0,#020617 52%,#000 100%);
+  color:var(--fg);font-family:system-ui,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
+  line-height:1.6;-webkit-font-smoothing:antialiased;padding:1.1rem 0 1.5rem;
+}
+.page{max-width:1140px;margin:0 auto;padding:0 1.1rem;}
+header{
+  position:sticky;top:0;z-index:40;
+  backdrop-filter:blur(18px);
+  background:linear-gradient(to bottom,rgba(15,23,42,0.98),rgba(15,23,42,0.9),transparent);
+  border-bottom:1px solid rgba(30,64,175,0.7);
+  margin-bottom:1rem;
+}
+.header-inner{
+  max-width:1140px;margin:0 auto;
+  padding:0.8rem 1.1rem 0.65rem;
+  display:flex;align-items:center;justify-content:space-between;gap:0.8rem;
+}
+.brand{display:flex;align-items:center;gap:0.75rem;}
+.brand-icon{
+  width:32px;height:32px;border-radius:999px;
+  border:1px solid rgba(248,250,252,0.3);
+  display:inline-flex;align-items:center;justify-content:center;
+  background:
+    radial-gradient(circle at 0 0,#22c55e,transparent 65%),
+    radial-gradient(circle at 100% 0,#38bdf8,transparent 70%),
+    radial-gradient(circle at 50% 110%,#a855f7,transparent 70%);
+  box-shadow:0 0 24px rgba(251,191,36,0.8);
+  font-size:0.9rem;font-weight:700;color:#020617;
+}
+.brand-title{font-size:0.98rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;}
+.brand-sub{font-size:0.7rem;color:var(--muted);}
+.tagline{font-size:0.7rem;color:var(--muted);max-width:320px;text-align:right;}
+.tagline span{
+  display:inline-flex;align-items:center;gap:0.25rem;
+  padding:0.15rem 0.55rem;border-radius:999px;
+  border:1px solid rgba(148,163,184,0.5);
+  background:radial-gradient(circle at 0 0,rgba(248,250,252,0.08),transparent 70%);
+  font-size:0.68rem;letter-spacing:0.08em;text-transform:uppercase;
+  margin-bottom:0.25rem;
+}
+@media(max-width:768px){.tagline{display:none;}}
+
+.hero{margin-bottom:1.2rem;}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1.1fr);
+  gap:1.4rem;align-items:center;
+}
+@media(max-width:768px){.hero-grid{grid-template-columns:1fr;}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:0.35rem;
+  padding:0.14rem 0.6rem;border-radius:999px;
+  font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--accent);
+  border:1px solid rgba(251,191,36,0.45);background:var(--accent-soft);
+  margin-bottom:0.85rem;
+}
+.eyebrow-dot{
+  width:7px;height:7px;border-radius:999px;
+  background:radial-gradient(circle,#fbbf24 0,#eab308 45%,transparent 75%);
+  box-shadow:0 0 10px rgba(251,191,36,0.9);
+}
+.hero-title{
+  font-size:clamp(1.9rem,4.1vw,2.5rem);
+  font-weight:700;line-height:1.2;margin-bottom:0.55rem;
+}
+.hero-title span.core{
+  background:linear-gradient(to right,#22c55e,#38bdf8,#a855f7,#f97316);
+  -webkit-background-clip:text;color:transparent;
+}
+.hero-subtitle{font-size:0.9rem;color:var(--muted);max-width:40rem;margin-bottom:0.8rem;}
+.hero-subtitle strong{color:#e5e7eb;}
+.hero-note{
+  font-size:0.78rem;color:var(--muted);
+  border-left:2px solid rgba(148,163,184,0.7);
+  padding-left:0.65rem;
+}
+.hero-note strong{color:#e5e7eb;}
+
+.map-card{
+  border-radius:20px;border:1px solid rgba(37,99,235,0.7);
+  background:
+    radial-gradient(circle at 0 0,rgba(56,189,248,0.24),transparent 60%),
+    radial-gradient(circle at 100% 0,rgba(168,85,247,0.2),transparent 65%),
+    linear-gradient(to bottom,#020617,#020617 50%,#020617);
+  padding:0.95rem;box-shadow:0 18px 40px rgba(15,23,42,1);
+}
+.map-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;}
+.map-title{font-size:0.9rem;font-weight:600;}
+.map-chip{
+  font-size:0.7rem;padding:0.14rem 0.55rem;border-radius:999px;
+  border:1px solid rgba(148,163,184,0.7);
+  background:rgba(15,23,42,0.98);
+}
+.map-body{
+  border-radius:16px;border:1px dashed rgba(148,163,184,0.7);
+  padding:0.8rem;background:rgba(15,23,42,0.95);
+  font-size:0.78rem;color:var(--muted);
+}
+.map-bands{display:flex;flex-wrap:wrap;gap:0.35rem;margin-top:0.5rem;}
+.band{
+  font-size:0.7rem;padding:0.16rem 0.45rem;border-radius:999px;
+  border:1px solid rgba(148,163,184,0.6);
+  background:rgba(15,23,42,0.98);color:#e5e7eb;
+}
+
+.section-header{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:0.75rem;
+  margin-bottom:0.85rem;border-top:1px solid rgba(15,23,42,0.9);
+  padding-top:0.8rem;
+}
+.section-title{font-size:0.98rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;}
+.section-kicker{font-size:0.75rem;color:var(--muted);max-width:420px;text-align:right;}
+@media(max-width:768px){.section-header{flex-direction:column;align-items:flex-start;}.section-kicker{text-align:left;}}
+
+.card{
+  border-radius:16px;border:1px solid var(--border-subtle);
+  background:radial-gradient(circle at top,rgba(15,23,42,0.92),rgba(2,6,23,0.98));
+  padding:0.8rem 0.9rem 0.85rem;
+  box-shadow:0 16px 38px rgba(15,23,42,0.95);
+  font-size:0.78rem;
+}
+.card-title{font-size:0.86rem;font-weight:600;margin-bottom:0.3rem;}
+.card-sub{font-size:0.74rem;color:var(--muted);margin-bottom:0.45rem;}
+
+.grid-3x4{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:0.8rem;
+}
+@media(max-width:1040px){
+  .grid-3x4{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media(max-width:780px){
+  .grid-3x4{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:520px){
+  .grid-3x4{grid-template-columns:minmax(0,1fr);}
+}
+
+.badge-row{display:flex;flex-wrap:wrap;gap:0.3rem;margin-top:0.3rem;}
+.badge{
+  font-size:0.68rem;padding:0.14rem 0.45rem;border-radius:999px;
+  border:1px solid rgba(148,163,184,0.7);
+  background:rgba(15,23,42,0.98);
+}
+
+.table-wrap{overflow-x:auto;margin-top:0.4rem;}
+table{
+  width:100%;border-collapse:collapse;font-size:0.75rem;
+  min-width:720px;
+}
+th,td{padding:0.3rem 0.4rem;text-align:left;}
+th{
+  font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;
+  color:var(--muted);
+  border-bottom:1px solid rgba(55,65,81,0.9);
+}
+tr:nth-child(even){background-color:rgba(15,23,42,0.72);}
+tr:nth-child(odd){background-color:rgba(15,23,42,0.4);}
+td:first-child{font-weight:500;}
+
+.highlight{color:var(--accent-strong);}
+footer{
+  margin-top:0.6rem;border-top:1px solid rgba(15,23,42,0.9);
+  padding-top:0.8rem;font-size:0.7rem;color:var(--muted);text-align:center;
+}
+footer span{color:#e5e7eb;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-icon">WM</div>
+      <div>
+        <div class="brand-title">World Mysticism Atlas</div>
+        <div class="brand-sub">Twelve streams of inner seeking across the globe</div>
+      </div>
+    </div>
+    <div class="tagline">
+      <span>Global Layer</span>
+      A wide-angle map of major mystical currents, aligned structurally with your other atlases.
+    </div>
+  </div>
+</header>
+
+<main class="page">
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Global Mystical Cartography
+      </div>
+      <h1 class="hero-title">
+        <span class="core">One Planet, Many Inner Maps</span><br/>
+        Twelve mystical traditions in comparative perspective
+      </h1>
+      <p class="hero-subtitle">
+        This atlas places <strong>twelve major mystical traditions</strong> on a single structured map.
+        It does not flatten them into “all the same,” but shows how each one answers similar
+        inner questions with a <strong>different sacred language</strong>.
+      </p>
+      <p class="hero-note">
+        <strong>How to read:</strong>
+        treat this as a <span class="highlight">navigation console</span> you can move between
+        with your other files (Prophets, Sufism, Origins, Comparative), keeping
+        <em>structure</em> in focus rather than debating belief.
+      </p>
+    </div>
+
+    <aside class="map-card">
+      <div class="map-header">
+        <div class="map-title">Axes for this atlas</div>
+        <div class="map-chip">Region · Era · Core Image · Practice</div>
+      </div>
+      <div class="map-body">
+        <p>Each tradition is summarized around four anchor questions:</p>
+        <div class="map-bands">
+          <div class="band"><strong>Where?</strong> Primary region / culture.</div>
+          <div class="band"><strong>When?</strong> Approximate historical start / crystallization.</div>
+          <div class="band"><strong>Core image?</strong> Central metaphor or symbol.</div>
+          <div class="band"><strong>What do people actually do?</strong> Typical inner practices.</div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2 class="section-title">1. Snapshot – Twelve Traditions</h2>
+    <p class="section-kicker">
+      A quick “index grid” so you can visually scan the field before zooming into any single tradition.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-3x4">
+      <div>
+        <h3 class="card-title">Sufism (Islamic)</h3>
+        <p class="card-sub">Heart polished to reflect divine light.</p>
+        <ul>
+          <li>Regions: Middle East, Anatolia, South Asia, Africa</li>
+          <li>Practices: dhikr, sohbet, service, poetry</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Kabbalah (Jewish)</h3>
+        <p class="card-sub">Tree of Sefirot and divine flow.</p>
+        <ul>
+          <li>Regions: Europe, Middle East, later global</li>
+          <li>Practices: text meditation, permutations, intention</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Christian Mysticism</h3>
+        <p class="card-sub">Union with Christ in love.</p>
+        <ul>
+          <li>Regions: Mediterranean, Europe, global</li>
+          <li>Practices: contemplative prayer, sacraments, silence</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Zoroastrian Light Mysticism</h3>
+        <p class="card-sub">Fire and light as truth.</p>
+        <ul>
+          <li>Regions: Ancient / modern Iran, diaspora</li>
+          <li>Practices: fire rites, ethical alignment</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Hindu Bhakti & Vedantic Mysticism</h3>
+        <p class="card-sub">Love of the divine and nondual insight.</p>
+        <ul>
+          <li>Regions: India, South Asia</li>
+          <li>Practices: mantra, kirtan, meditation, guru lineages</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Buddhist Mahayana/Vajrayana</h3>
+        <p class="card-sub">Emptiness, compassion, luminous mind.</p>
+        <ul>
+          <li>Regions: Tibet, Himalayas, East Asia</li>
+          <li>Practices: meditation, mantra, visualization</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Taoist Inner Alchemy</h3>
+        <p class="card-sub">Flow with the Dao, refinement of qi.</p>
+        <ul>
+          <li>Regions: China, East Asia</li>
+          <li>Practices: breathing, energy work, stillness</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Shinto / Kami Mysticism</h3>
+        <p class="card-sub">Reverence for kami (spirits) in nature.</p>
+        <ul>
+          <li>Regions: Japan</li>
+          <li>Practices: shrine rituals, purity, seasonal rites</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Indigenous / Shamanic Currents</h3>
+        <p class="card-sub">Spirit journeys & relational cosmos.</p>
+        <ul>
+          <li>Regions: Siberia, Americas, Africa, Oceania</li>
+          <li>Practices: trance, drums, vision quests</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Sikh Mysticism</h3>
+        <p class="card-sub">Name (Naam) and remembrance.</p>
+        <ul>
+          <li>Regions: Punjab, global diaspora</li>
+          <li>Practices: kirtan, seva (service), meditation on Naam</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Hermetic / Western Esoteric</h3>
+        <p class="card-sub">As above, so below.</p>
+        <ul>
+          <li>Regions: Mediterranean, Europe, modern West</li>
+          <li>Practices: symbolic reading, ritual, alchemical imagery</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="card-title">Native American Vision Traditions</h3>
+        <p class="card-sub">Vision, land, and ancestor presence.</p>
+        <ul>
+          <li>Regions: North / South America</li>
+          <li>Practices: fasting, solitary retreats, ritual circles</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2 class="section-title">2. Structural Comparison – Region, Era, Image, Practice</h2>
+    <p class="section-kicker">
+      A compact matrix that lets you see contrast and kinship at the same time.
+    </p>
+  </div>
+  <article class="card">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Tradition</th>
+            <th>Primary Region</th>
+            <th>Approx. Era</th>
+            <th>Core Image</th>
+            <th>Typical Practices</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sufism</td>
+            <td>Middle East, wider Islamic world</td>
+            <td>8th–12th c. CE (classical)</td>
+            <td>Polished heart, divine light</td>
+            <td>Dhikr, poetry, guidance of shaykh, service</td>
+          </tr>
+          <tr>
+            <td>Kabbalah</td>
+            <td>Europe, Middle East</td>
+            <td>12th–16th c. CE (classical)</td>
+            <td>Tree of Sefirot, divine emanation</td>
+            <td>Text meditation, symbolic readings, intention</td>
+          </tr>
+          <tr>
+            <td>Christian Mysticism</td>
+            <td>Mediterranean, Europe</td>
+            <td>3rd c. CE onward</td>
+            <td>Union with Christ in love</td>
+            <td>Contemplation, sacraments, asceticism</td>
+          </tr>
+          <tr>
+            <td>Zoroastrian Light Mysticism</td>
+            <td>Persia / Iran</td>
+            <td>2nd millennium BCE onward</td>
+            <td>Fire, light vs. darkness</td>
+            <td>Fire ritual, ethical discipline, purity</td>
+          </tr>
+          <tr>
+            <td>Hindu Bhakti / Vedanta</td>
+            <td>Indian subcontinent</td>
+            <td>1st millennium BCE onward</td>
+            <td>Beloved deity & nondual self</td>
+            <td>Mantra, devotion, meditation, pilgrimage</td>
+          </tr>
+          <tr>
+            <td>Buddhist Mahayana/Vajrayana</td>
+            <td>Himalayas, East Asia</td>
+            <td>1st millennium CE onward</td>
+            <td>Emptiness, luminous mind</td>
+            <td>Meditation, mantra, mandala visualization</td>
+          </tr>
+          <tr>
+            <td>Taoist Inner Alchemy</td>
+            <td>China, East Asia</td>
+            <td>Late antiquity onward</td>
+            <td>Dao flow, subtle energies</td>
+            <td>Qi work, breathing, stillness, diet practices</td>
+          </tr>
+          <tr>
+            <td>Shinto / Kami</td>
+            <td>Japan</td>
+            <td>Ancient, codified later</td>
+            <td>Kami presence in nature</td>
+            <td>Shrine rites, purification, festivals</td>
+          </tr>
+          <tr>
+            <td>Indigenous / Shamanic</td>
+            <td>Global (Siberia, Americas, etc.)</td>
+            <td>Prehistoric roots</td>
+            <td>Spirit journey, relational cosmos</td>
+            <td>Drums, trance, healing, ceremony</td>
+          </tr>
+          <tr>
+            <td>Sikh Mysticism</td>
+            <td>Punjab, diaspora</td>
+            <td>15th c. CE onward</td>
+            <td>Name (Naam) as presence of God</td>
+            <td>Kirtan, scripture recitation, service</td>
+          </tr>
+          <tr>
+            <td>Hermetic / Esoteric</td>
+            <td>Mediterranean, Europe</td>
+            <td>Late antiquity, Renaissance revivals</td>
+            <td>As above, so below</td>
+            <td>Symbolic ritual, alchemical meditation</td>
+          </tr>
+          <tr>
+            <td>Native American Vision Traditions</td>
+            <td>Americas</td>
+            <td>Ancient, oral</td>
+            <td>Vision and land as teacher</td>
+            <td>Vision quest, fasting, sweat lodge, dance</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2 class="section-title">3. How This Aligns with Your Existing Atlases</h2>
+    <p class="section-kicker">
+      Using the same width, tone, and structure as your previous comparative files.
+    </p>
+  </div>
+  <article class="card">
+    <p>
+      This World Mysticism Atlas is sized and styled to sit next to your
+      <strong>Mysticism Comparative Atlas</strong>, the <strong>Sufism</strong> and <strong>Sufism Origins</strong> atlases,
+      and your <strong>Prophets Atlases</strong>. Think of it like:
+    </p>
+    <ul>
+      <li><strong>Vertical zoom:</strong> Prophets → Sufism → Sufism Origins (Abrahamic focus).</li>
+      <li><strong>Horizontal zoom:</strong> This file (twelve global traditions) across the world map.</li>
+    </ul>
+    <p style="margin-top:0.45rem;">
+      Same max width, same dark aesthetic, same “card + table + timeline” logic,
+      so you can flip between them without losing visual orientation.
+    </p>
+  </article>
+</section>
+
+</main>
+
+<footer>
+  World Mysticism Atlas · <span>Twelve different grammars of the same human thirst for depth</span>
+</footer>
+
+</body>
+</html>

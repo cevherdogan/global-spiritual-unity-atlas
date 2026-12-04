@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Babür Mirası – Türkiye & Pakistan Karşılaştırmalı Atlas Kartı</title>
+<style>
+:root{
+  --bg:#020617;--card:#020617;--accent:#fbbf24;--accent-soft:rgba(251,191,36,0.18);
+  --accent-strong:#f59e0b;--fg:#f9fafc;--muted:#9ca3af;--border-subtle:rgba(148,163,184,0.4);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  background:radial-gradient(circle at top,#111827 0,#020617 55%,#000 100%);
+  color:var(--fg);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  padding:1.1rem 0 1.5rem;
+}
+.page{max-width:1140px;margin:0 auto;padding:0 1.1rem;}
+header{
+  margin-bottom:1rem;
+  display:flex;justify-content:space-between;align-items:flex-end;gap:0.75rem;
+}
+@media(max-width:768px){header{flex-direction:column;align-items:flex-start;}}
+h1{
+  font-size:clamp(1.7rem,3.4vw,2.2rem);
+  line-height:1.2;
+}
+h1 span.core{
+  background:linear-gradient(to right,#22c55e,#38bdf8,#a855f7,#f97316);
+  -webkit-background-clip:text;color:transparent;
+}
+header p{font-size:0.8rem;color:var(--muted);max-width:420px;}
+header p span{color:#e5e7eb;}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0.9rem;
+}
+@media(max-width:880px){.grid{grid-template-columns:minmax(0,1fr);}}
+.card{
+  border-radius:16px;
+  border:1px solid var(--border-subtle);
+  background:radial-gradient(circle at top,rgba(15,23,42,0.92),rgba(2,6,23,0.98));
+  padding:0.85rem 0.95rem 0.9rem;
+  box-shadow:0 16px 38px rgba(15,23,42,0.95);
+  font-size:0.8rem;
+}
+.card h2{
+  font-size:0.9rem;
+  margin-bottom:0.2rem;
+  letter-spacing:0.09em;
+  text-transform:uppercase;
+}
+.card-sub{font-size:0.76rem;color:var(--muted);margin-bottom:0.4rem;}
+.pill-row{display:flex;flex-wrap:wrap;gap:0.35rem;margin-bottom:0.4rem;}
+.pill{
+  font-size:0.7rem;
+  padding:0.14rem 0.55rem;
+  border-radius:999px;
+  border:1px solid rgba(148,163,184,0.6);
+  background:rgba(15,23,42,0.96);
+}
+.split{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0.7rem;
+}
+@media(max-width:640px){.split{grid-template-columns:minmax(0,1fr);}}
+.country-title{
+  font-size:0.8rem;
+  text-transform:uppercase;
+  letter-spacing:0.12em;
+  margin-bottom:0.25rem;
+  color:var(--accent);
+}
+ul{padding-left:1.05rem;margin:0;}
+li+li{margin-top:0.12rem;}
+footer{
+  margin-top:0.9rem;
+  border-top:1px solid rgba(15,23,42,0.9);
+  padding-top:0.6rem;
+  font-size:0.7rem;
+  color:var(--muted);
+  text-align:center;
+}
+footer span{color:#e5e7eb;}
+</style>
+</head>
+<body>
+<main class="page">
+
+<header>
+  <div>
+    <h1><span class="core">Babür Mirası</span><br/>Türkiye &amp; Pakistan – Dört Boyutlu Karşılaştırma</h1>
+  </div>
+  <p>
+    Bu kart, Babür/Mughal mirasının <span>Pakistan’da doğrudan kurucu hafıza</span>,
+    <span>Türkiye’de ise “kardeş imparatorluk”</span> ve ortak tasavvuf zemini olarak
+    nasıl yaşadığını dört boyutta (Dil, Tasavvuf, Devlet, Sanat) özetler.
+  </p>
+</header>
+
+<section class="grid">
+
+  <article class="card">
+    <h2>Dil &amp; Edebiyat</h2>
+    <p class="card-sub">Urdu & Osmanlı Türkçesi üzerinden iki farklı hafıza inşası.</p>
+    <div class="pill-row">
+      <div class="pill">Urdu</div>
+      <div class="pill">Osmanlı Türkçesi</div>
+      <div class="pill">Farsça saray dili</div>
+      <div class="pill">İmparatorluk kütüphaneleri</div>
+    </div>
+    <div class="split">
+      <div>
+        <div class="country-title">Pakistan</div>
+        <ul>
+          <li>Urdu, Babür saray çevresinde şekillenen dil karışımının doğrudan mirasçısıdır.</li>
+          <li>Babür dönemi Farsça–Urdu edebiyatı, ulusal kanonun merkezindedir.</li>
+          <li>Şiir ve musiki geleneğinde Babür saray estetiği “bizim geçmişimiz” olarak anlatılır.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="country-title">Türkiye</div>
+        <ul>
+          <li>Osmanlı Türkçesi, Babür saray Farsçasıyla aynı edebî evrende, fakat ayrı bir kolda gelişmiştir.</li>
+          <li>Babür metinleri bizde “kardeş imparatorluğun edebiyatı” olarak okunur; doğrudan ulusal değil, paralel hafızadır.</li>
+          <li>Modern Türkçede Babür mirası genelde tarih ve akademi üzerinden bilinir, günlük dilde zayıftır.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <h2>Tasavvuf &amp; Tarikatlar</h2>
+    <p class="card-sub">Nakşbendî, Kadirî, Chishtî damarlarının iki ülkedeki devamı.</p>
+    <div class="pill-row">
+      <div class="pill">Nakşbendî – Müceddidî</div>
+      <div class="pill">Kadirî</div>
+      <div class="pill">Chishtî</div>
+      <div class="pill">Türbe ziyareti</div>
+    </div>
+    <div class="split">
+      <div>
+        <div class="country-title">Pakistan</div>
+        <ul>
+          <li>Babür döneminde güçlenen Nakşbendî–Müceddidî çizgi, bugün de önemli bir referans çerçevedir.</li>
+          <li>Büyük Sufi türbeleri, ulusal ve dini kimlik inşasında “merkezî mekânlar”dır.</li>
+          <li>Devlet–tarikat ilişkisi, Babür mirasının gölgesinde hâlâ tartışılır.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="country-title">Türkiye</div>
+        <ul>
+          <li>Nakşbendî ve Kadirî kollar, Babür hattıyla ortak Orta Asya köklerini paylaşır.</li>
+          <li>Türbe ve tekke kültürü, Cumhuriyet dönemi yasaklarına rağmen toplumsal hafızada güçlüdür.</li>
+          <li>Tarikat–devlet ilişkisi tartışılırken, Babür örneği tarihsel karşılaştırma malzemesi olabilir.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <h2>Devlet &amp; İmparatorluk Hafızası</h2>
+    <p class="card-sub">“Kimin geçmişi?” sorusuna verilen iki farklı cevap.</p>
+    <div class="pill-row">
+      <div class="pill">İmparatorluk mirası</div>
+      <div class="pill">Seküler ulus-devlet</div>
+      <div class="pill">Kurucu anlatılar</div>
+    </div>
+    <div class="split">
+      <div>
+        <div class="country-title">Pakistan</div>
+        <ul>
+          <li>Babür/Mughal tarihi, modern Pakistan’ın “Müslüman Hint altkıtası” anlatısının belkemiğidir.</li>
+          <li>Devlet kendini, Delhi–Lahor–Babür mirasının devamı olarak görmeye eğilimlidir.</li>
+          <li>İngiliz sömürgeciliğine karşı direniş anlatısı da Babür’ün çöküşüyle bağ kurulerek okunur.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="country-title">Türkiye</div>
+        <ul>
+          <li>Burada kurucu hafıza Osmanlı’dır; Babür ise “paralel imparatorluk” olarak yan sahnededir.</li>
+          <li>Türk dış politika ve kültür diplomasisinde Babür mirası, Pakistan ve Hindistan’la ortak zemin üretmek için zaman zaman hatırlanır.</li>
+          <li>İmparatorluk sonrası ulus-devletleşme süreçleri (Ankara &amp; İslamabad) karşılaştırmalı okunabilir.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <h2>Sanat, Mimari &amp; Müzik</h2>
+    <p class="card-sub">Taj Mahal’den Osmanlı külliyelerine ve qawwali’den ilahilere uzanan hat.</p>
+    <div class="pill-row">
+      <div class="pill">Taj Mahal</div>
+      <div class="pill">Külliyeler</div>
+      <div class="pill">Bahçe mimarisi</div>
+      <div class="pill">Qawwali &amp; ilahi</div>
+    </div>
+    <div class="split">
+      <div>
+        <div class="country-title">Pakistan</div>
+        <ul>
+          <li>Babür mimarisi (bahçe, kubbe, kemer) Pakistan şehirlerinde “bizim estetiğimiz” olarak sürer.</li>
+          <li>Qawwali ve Sufi müzik, Babür saray kültüründen beslenen canlı bir sahneye sahiptir.</li>
+          <li>Saray minyatürü ve hat geleneği, ulusal sanat eğitiminde güçlü referanslardandır.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="country-title">Türkiye</div>
+        <ul>
+          <li>Osmanlı mimarisi, Babür’le akraba bir Timurlu estetiğini Anadolu’ya uyarlanmış hâlde taşır.</li>
+          <li>İlahi, kaside ve tasavvuf musikisi, qawwali ile aynı ruh ailesinin farklı dil ve formda üyeleridir.</li>
+          <li>Son yıllarda tarih dizileri ve belgeseller, Babür ve Osmanlı estetiklerini birlikte gündeme getirerek yeni bir görsel hafıza kuruyor.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<footer>
+  Babür Mirası Karşılaştırmalı Kart · <span>Pakistan için kurucu hafıza, Türkiye için kardeş imparatorluk ve ortak tasavvuf zemini.</span>
+</footer>
+
+</main>
+</body>
+</html>

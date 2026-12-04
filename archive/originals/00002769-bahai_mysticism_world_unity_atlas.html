@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Baha'i Mysticism & World Unity Atlas</title>
+<style>
+:root{
+  --bg:#020617;--card:#020617;--fg:#f9fafb;--muted:#9ca3af;
+  --accent:#fbbf24;--accent-soft:rgba(251,191,36,0.16);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  background:radial-gradient(circle at top,#111827 0,#020617 55%,#000 100%);
+  color:var(--fg);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  padding:1.2rem 0 1.8rem;
+}
+.page{max-width:1140px;margin:0 auto;padding:0 1.2rem;}
+h1,h2,h3{font-weight:600;}
+header{margin-bottom:1.3rem;}
+.hero-title{
+  font-size:clamp(1.9rem,3.6vw,2.5rem);
+  line-height:1.15;
+}
+.hero-title span.core{
+  background:linear-gradient(to right,#22c55e,#38bdf8,#a855f7,#f97316);
+  -webkit-background-clip:text;color:transparent;
+}
+.hero-sub{
+  margin-top:0.45rem;
+  font-size:0.9rem;
+  color:var(--muted);
+  max-width:780px;
+}
+.chips{
+  display:flex;flex-wrap:wrap;gap:0.4rem;
+  margin-top:0.5rem;font-size:0.7rem;
+}
+.chip{
+  padding:0.16rem 0.6rem;
+  border-radius:999px;
+  border:1px solid rgba(148,163,184,0.7);
+  background:rgba(15,23,42,0.96);
+}
+.section-head{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:0.8rem;
+  margin:0.9rem 0 0.4rem;
+}
+.section-head h2{font-size:1.02rem;}
+.section-note{
+  font-size:0.78rem;color:var(--muted);max-width:360px;text-align:right;
+}
+@media(max-width:768px){
+  .section-head{flex-direction:column;align-items:flex-start;}
+  .section-note{text-align:left;}
+}
+.grid-2{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0.9rem;
+}
+.grid-3{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:0.9rem;
+}
+@media(max-width:1024px){.grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:720px){
+  .grid-2,.grid-3{grid-template-columns:minmax(0,1fr);}
+}
+.card{
+  border-radius:16px;
+  border:1px solid rgba(148,163,184,0.35);
+  background:radial-gradient(circle at top,rgba(15,23,42,0.96),rgba(2,6,23,0.98));
+  box-shadow:0 16px 38px rgba(15,23,42,0.95);
+  padding:0.9rem 0.95rem 0.95rem;
+  font-size:0.82rem;
+}
+.card h3{font-size:0.96rem;margin-bottom:0.25rem;}
+.card-sub{font-size:0.78rem;color:var(--muted);margin-bottom:0.35rem;}
+ul{margin:0.2rem 0 0 0;padding-left:1.05rem;}
+ul li+li{margin-top:0.12rem;}
+.table-wrap{overflow-x:auto;margin-top:0.35rem;}
+table{
+  width:100%;border-collapse:collapse;font-size:0.78rem;min-width:760px;
+}
+th,td{
+  padding:0.32rem 0.45rem;
+  border-bottom:1px solid rgba(30,41,59,0.9);
+  vertical-align:top;
+}
+th{
+  font-size:0.7rem;
+  text-transform:uppercase;
+  letter-spacing:0.08em;
+  color:var(--muted);
+  background:rgba(15,23,42,0.9);
+}
+tr:nth-child(even){background:rgba(15,23,42,0.7);}
+tr:nth-child(odd){background:rgba(15,23,42,0.45);}
+blockquote{
+  margin:0.4rem 0 0;
+  padding-left:0.6rem;
+  border-left:2px solid rgba(148,163,184,0.8);
+  font-size:0.78rem;
+  color:var(--muted);
+  font-style:italic;
+}
+footer{
+  margin-top:1.1rem;
+  border-top:1px solid rgba(15,23,42,0.95);
+  padding-top:0.7rem;
+  font-size:0.72rem;
+  color:var(--muted);
+  text-align:center;
+}
+footer span{color:#e5e7eb;}
+.badge-row{display:flex;flex-wrap:wrap;gap:0.28rem;margin-top:0.1rem;}
+.badge{
+  font-size:0.65rem;
+  padding:0.08rem 0.45rem;
+  border-radius:999px;
+  border:1px solid rgba(148,163,184,0.6);
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+<header>
+  <div class="hero-title">
+    <span class="core">Baha'i Mysticism &amp; World Unity Atlas</span><br/>
+    Progressive Revelation · Unity of Humanity · Inner Light
+  </div>
+  <p class="hero-sub">
+    A multi-layer presentation of the Baha'i Faith as a modern monotheistic and mystic movement:
+    its origins from Shi'a and Islamic soil, its claim of unifying past revelations, and its deep
+    resonances with Sufi, Quaker, and indigenous “inner light” traditions.
+  </p>
+  <div class="chips">
+    <span class="chip">Progressive Revelation</span>
+    <span class="chip">Unity of Religions</span>
+    <span class="chip">World Governance</span>
+    <span class="chip">Inner Transformation &amp; Service</span>
+  </div>
+</header>
+
+<section>
+  <div class="section-head">
+    <h2>1. Timeline – From Báb to Global Community</h2>
+    <p class="section-note">
+      Broad strokes from 19th-century Persia to present, focusing on spiritual claims, not politics.
+    </p>
+  </div>
+  <article class="card">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Period</th>
+            <th>Figures &amp; Events</th>
+            <th>Mystic / Theological Emphasis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1844–1850</td>
+            <td>The Báb in Persia; announcement of a new revelation and a coming “One Whom God shall make manifest.”</td>
+            <td>Apocalyptic expectation, intense devotion, continuity with Shi'a messianic hope.</td>
+          </tr>
+          <tr>
+            <td>1853–1892</td>
+            <td>Bahá'u'lláh's exile (Tehran → Baghdad → Istanbul → Edirne → Akka); formulation of Baha'i teachings.</td>
+            <td>Unity of religions, oneness of humanity, new world order envisioned as spiritual necessity.</td>
+          </tr>
+          <tr>
+            <td>1892–1921</td>
+            <td>'Abdu'l‑Bahá as interpreter and exemplar; travels to Europe and North America.</td>
+            <td>Bridging East and West; rational-mystic explanation of unity, peace, and social justice.</td>
+          </tr>
+          <tr>
+            <td>1921–1957</td>
+            <td>Shoghi Effendi; systematic development of institutions; expansion of the community.</td>
+            <td>Translation, commentary, and building a global administrative structure.</td>
+          </tr>
+          <tr>
+            <td>1963–Today</td>
+            <td>Universal House of Justice in Haifa; worldwide Baha'i community in many countries.</td>
+            <td>Practical focus: grassroots education, consultation, peace and development work.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>2. Core Concepts – Inner &amp; Outer Layers</h2>
+    <p class="section-note">
+      Key ideas that make Baha'i both a doctrinal system and a mystic-ethical practice.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-3">
+      <div>
+        <h3>Progressive Revelation</h3>
+        <p class="card-sub">One God, many messengers, unfolding in history.</p>
+        <ul>
+          <li>Religions seen as successive chapters of one story.</li>
+          <li>Abraham, Moses, Buddha, Jesus, Muhammad, Baha'u'llah, etc. in one line.</li>
+          <li>Differences explained as context and time-specific laws.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Oneness of Humanity</h3>
+        <p class="card-sub">Humanity as a single family, beyond race and nation.</p>
+        <ul>
+          <li>Racism, nationalism, sexism viewed as spiritual diseases.</li>
+          <li>Unity is not uniformity: diversity is valued.</li>
+          <li>World peace as a spiritual and structural goal.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Inner Transformation &amp; Service</h3>
+        <p class="card-sub">Mystic life expressed as service to the world.</p>
+        <ul>
+          <li>Prayer and meditation paired with concrete action.</li>
+          <li>Spiritual growth measured by character and service.</li>
+          <li>Community-building as a form of worship.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:0.7rem;">
+      <div>
+        <h3>Consultation &amp; Governance</h3>
+        <p class="card-sub">Group decision-making as spiritual practice.</p>
+        <ul>
+          <li>No clergy; elected councils at local, national, global levels.</li>
+          <li>Consultation emphasizes humility, listening, truth-seeking.</li>
+          <li>Vision of a future world commonwealth.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Scripture &amp; Interpretation</h3>
+        <p class="card-sub">A rich written corpus with mystical, ethical, and social texts.</p>
+        <ul>
+          <li>Writings of Bahá'u'lláh, the Báb, 'Abdu'l‑Bahá.</li>
+          <li>Texts read both devotionally and analytically.</li>
+          <li>Strong sense of continuity with Qur'an and Bible.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>3. Relation to Islam, Sufism &amp; Other Monotheisms</h2>
+    <p class="section-note">
+      A bridge model: from Shi'a soil into a wider global theology of unity.
+    </p>
+  </div>
+  <article class="card">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Axis</th>
+            <th>Islam / Classical Monotheism</th>
+            <th>Baha'i Perspective</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Source</td>
+            <td>Revelation through specific prophets (Moses, Jesus, Muhammad...)</td>
+            <td>Same chain, extended: Baha'u'llah as a new Manifestation in that line.</td>
+          </tr>
+          <tr>
+            <td>Finality</td>
+            <td>Islam often sees Muhammad as “Seal of the Prophets.”</td>
+            <td>Revelation is principled but open; history continues with new chapters.</td>
+          </tr>
+          <tr>
+            <td>Sufism &amp; Mysticism</td>
+            <td>Sufi focus on inner unity, love, and fana (ego annihilation).</td>
+            <td>Baha'i writings echo inner transformation but embed it in a global social program.</td>
+          </tr>
+          <tr>
+            <td>Unity of Religions</td>
+            <td>Often emphasize their own path as final or superior.</td>
+            <td>All major religions seen as valid stages of one divine plan.</td>
+          </tr>
+          <tr>
+            <td>Community Form</td>
+            <td>Mosque/church/synagogue with clergy and hierarchy (in most cases).</td>
+            <td>No clergy; elected bodies; consultation as spiritual method.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <blockquote>
+      From a Sufi lens, Baha'i can be read as a highly structured attempt to turn inner unity into a
+      global, institutional form of collective life.
+    </blockquote>
+  </article>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>4. Projections – Connections to Your Other Atlases</h2>
+    <p class="section-note">
+      How Baha'i sits inside your wider map: Sufism, Quaker Inner Light, Native American, and global
+      mysticism.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-3">
+      <div>
+        <h3>With Sufism &amp; Bawa</h3>
+        <p class="card-sub">Inner unity, love, and global horizon.</p>
+        <ul>
+          <li>Shared language of unity, love, and purification.</li>
+          <li>Baha'i: more explicit global institutional design.</li>
+          <li>Sufi/Bawa: more fluid, heart-centered, non-institutional.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>With Quaker Inner Light</h3>
+        <p class="card-sub">Inner guidance meets structured global vision.</p>
+        <ul>
+          <li>Both reject rigid clergy structures.</li>
+          <li>Emphasis on equality, peace, and integrity.</li>
+          <li>Baha'i adds strong prophetic claims and global governance ideas.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>With Indigenous Traditions</h3>
+        <p class="card-sub">Unity-in-diversity and respect for cultures.</p>
+        <ul>
+          <li>Affirms value of all cultures and indigenous wisdom.</li>
+          <li>Land and justice issues resonate with Baha'i social teachings.</li>
+          <li>Can be read as a “world-family” theology facing colonization history.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>5. Clue Layer – Questions for Deeper Study</h2>
+    <p class="section-note">
+      Not answers, but research prompts and philosophical hooks for your next steps.
+    </p>
+  </div>
+  <article class="card">
+    <p class="card-sub">Use these as “anchors” for future atlases, Medium pieces, or book chapters.</p>
+    <div class="badge-row">
+      <span class="badge">Progressive revelation vs. “final prophet” logic</span>
+      <span class="badge">Inner mystic life vs. outer world order</span>
+      <span class="badge">Unity without erasing difference</span>
+      <span class="badge">Institutions as spiritual organs</span>
+      <span class="badge">Post-colonial lens on world unity</span>
+      <span class="badge">Baha'i vs. Sufi universalism</span>
+      <span class="badge">Quaker–Baha'i parallels</span>
+    </div>
+    <ul style="margin-top:0.4rem;">
+      <li>How does Baha'i “unity of religions” compare with your Sufism/World Mysticism 12-traditions model?</li>
+      <li>In what ways does Baha'i succeed or struggle in turning mystic ideals into real institutions?</li>
+      <li>How might Native American perspectives on land challenge or enrich Baha'i world-order ideas?</li>
+      <li>Where do Bawa’s teachings and Baha'i texts converge or diverge on ego, love, and service?</li>
+      <li>Could Quaker-style inner listening and Baha'i consultation be combined in your own practice?</li>
+    </ul>
+  </article>
+</section>
+
+<footer>
+  Baha'i Mysticism &amp; World Unity Atlas · <span>A structural, clue-rich map for deeper comparative work.</span>
+</footer>
+
+</main>
+</body>
+</html>

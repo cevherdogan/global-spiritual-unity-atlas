@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bilingual, source-aware atlas for exploring mystical traditions without treating distinct communities as interchangeable.">
+  <title>World Mysticism Atlas · Recovery Edition</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">✳</span><span>WORLD MYSTICISM<br><b>ATLAS</b></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#map" data-i18n="navMap">Map</a>
+      <a href="#traditions" data-i18n="navTraditions">Traditions</a>
+      <a href="#method" data-i18n="navMethod">Method</a>
+      <a href="#archive" data-i18n="navArchive">Archive</a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Language">
+      <button type="button" class="active" data-language="en" aria-pressed="true">EN</button>
+      <button type="button" data-language="tr" aria-pressed="false">TR</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">RECOVERY EDITION · v0.1.0</p>
+        <h1 data-i18n="heroTitle">Many paths.<br><em>Careful comparison.</em></h1>
+        <p class="lead" data-i18n="heroLead">A living atlas for exploring mystical traditions through their own histories, places, and voices. Similarity is a question to investigate, never a shortcut to sameness.</p>
+        <a class="button" href="#traditions" data-i18n="explore">Explore the traditions <span>↘</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="globe">✳</div>
+        <span class="orbit-label label-one">PLACE</span><span class="orbit-label label-two">PRACTICE</span><span class="orbit-label label-three">HISTORY</span>
+      </div>
+      <div class="hero-foot"><span data-i18n="scopeLabel">ARCHIVE RECOVERED</span><strong>19 original HTML works</strong><span class="foot-divider">·</span><span data-i18n="scopeNote">kept intact beside this new index</span></div>
+    </section>
+
+    <section class="map-section" id="map">
+      <div class="wrap section-head">
+        <div><p class="eyebrow" data-i18n="mapEyebrow">01 / A WORLD OF CONTEXTS</p><h2 data-i18n="mapTitle">Find a place to begin.</h2></div>
+        <p data-i18n="mapNote">A schematic orientation map, not a boundary map. Some traditions are transregional; Indigenous nations are not represented by one point.</p>
+      </div>
+      <div class="wrap map-panel">
+        <div class="map-canvas" aria-label="Schematic world map showing broad regions connected to selected traditions">
+          <svg class="continents" viewBox="0 0 1000 480" role="img" aria-labelledby="mapSvgTitle mapSvgDesc" preserveAspectRatio="xMidYMid meet">
+            <title id="mapSvgTitle">Schematic map of broad regions</title>
+            <desc id="mapSvgDesc">Simplified, non-territorial continent shapes. Tradition markers indicate broad historical regions only.</desc>
+            <path d="M70 100 120 72 180 77 217 108 204 137 228 160 214 189 180 205 166 238 145 239 129 216 101 210 89 177 65 161 56 127Z"/>
+            <path d="M196 242 228 252 246 278 238 318 252 342 237 394 214 428 198 395 201 362 185 329 191 296 174 272Z"/>
+            <path d="M310 106 345 89 374 101 383 126 367 145 345 141 329 161 306 149 294 128Z"/>
+            <path d="M367 161 414 144 447 157 467 184 454 221 464 255 443 290 435 327 413 355 390 325 381 291 365 260 371 225 351 195Z"/>
+            <path d="M432 104 486 82 547 91 571 112 626 104 662 119 710 111 758 126 808 119 857 141 878 166 855 186 807 184 777 205 744 196 716 222 679 218 653 239 621 224 593 243 563 225 535 234 512 210 480 214 467 188 440 175Z"/>
+            <path d="M750 258 784 245 816 258 829 283 814 304 783 305 760 289Z"/>
+            <path d="M868 340 890 333 908 348 902 369 881 372 868 359Z"/>
+          </svg>
+          <div id="mapMarkers" class="map-markers" aria-label="Tradition markers"></div>
+          <div class="map-legend"><span class="legend-dot"></span><span data-i18n="mapLegend">Approximate historical region</span><span class="legend-band"></span><span data-i18n="mapLegendMany">Multiple nations / traditions</span></div>
+        </div>
+        <aside class="map-aside"><p class="eyebrow" data-i18n="mapAsideEyebrow">A NOTE ON PLACE</p><h3 data-i18n="mapAsideTitle">No tradition fits in a pin.</h3><p data-i18n="mapAsideText">Migration, diaspora, language, community, and change across time shape these histories. The map is a doorway into sources, not a claim about borders or a single origin.</p><a href="#method" class="text-link" data-i18n="readMethod">Read the comparison method →</a></aside>
+      </div>
+    </section>
+
+    <section class="traditions wrap" id="traditions">
+      <div class="section-head">
+        <div><p class="eyebrow" data-i18n="tradEyebrow">02 / THE RECOVERED INDEX</p><h2 data-i18n="tradTitle">Twelve starting points.</h2></div>
+        <p data-i18n="tradNote">Names follow the recovered English atlas. Search or select a region; each entry points back to its preserved source.</p>
+      </div>
+      <div class="filters">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search traditions, places, or themes" data-i18n-placeholder="searchPlaceholder" autocomplete="off"></label>
+        <label class="select-wrap"><span class="sr-only" data-i18n="regionLabel">Region</span><select id="regionFilter"><option value="all" data-i18n="allRegions">All regions</option></select></label>
+        <label class="select-wrap"><span class="sr-only" data-i18n="evidenceLabel">Evidence status</span><select id="evidenceFilter"><option value="all" data-i18n="allEvidence">All evidence statuses</option><option value="unassessed" data-i18n="unassessed">Not yet assessed</option></select></label>
+      </div>
+      <p id="resultCount" class="result-count" aria-live="polite"></p>
+      <div id="traditionGrid" class="tradition-grid"></div>
+      <div id="emptyState" class="empty-state" hidden data-i18n="empty">No entries match. Try a broader search.</div>
+    </section>
+
+    <section class="comparison" id="method">
+      <div class="wrap comparison-grid">
+        <div><p class="eyebrow" data-i18n="methodEyebrow">03 / HOW TO COMPARE</p><h2 data-i18n="methodTitle">Resonance is not proof.</h2><p class="method-lead" data-i18n="methodLead">The recovered pages suggest parallels. This release treats those as research prompts until the evidence is checked.</p></div>
+        <div class="method-cards">
+          <article class="method-card"><span class="status-icon documented">D</span><div><h3 data-i18n="documentedTitle">Documented connection</h3><p data-i18n="documentedText">A traceable historical relationship supported by named records, dates, people, texts, or institutions. Cite the evidence and limits.</p><span class="status-chip" data-i18n="notPopulated">No claims entered in v0.1.0</span></div></article>
+          <article class="method-card"><span class="status-icon thematic">T</span><div><h3 data-i18n="thematicTitle">Thematic comparison</h3><p data-i18n="thematicText">A carefully bounded resemblance in an idea or practice. It does not establish contact, shared origin, or equivalence.</p><span class="status-chip" data-i18n="promptOnly">Research prompt only</span></div></article>
+          <article class="method-card"><span class="status-icon community">N</span><div><h3 data-i18n="nationTitle">Community-specific record</h3><p data-i18n="nationText">Use a Nation or community’s own name and sources where possible. Do not generalize sacred knowledge or turn many peoples into one tradition.</p><span class="status-chip" data-i18n="manyVoices">Many voices · no single marker</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources wrap" id="sources">
+      <p class="eyebrow" data-i18n="sourceEyebrow">04 / SOURCES & CARE</p><h2 data-i18n="sourceTitle">Start with the people and the record.</h2>
+      <p class="source-intro" data-i18n="sourceIntro">The atlas is a recovery and organizing layer. It does not certify every statement in the historical HTML files. New comparative claims need direct, attributed sources before they are presented as findings.</p>
+      <div class="source-list">
+        <a href="https://americanindian.si.edu/nk360/about/essential-understandings" target="_blank" rel="noopener"><span>01</span><strong>National Museum of the American Indian · Essential Understandings</strong><b>↗</b><small data-i18n="sourceNmai">American Indian cultures: diversity, place, language, community, and continuity.</small></a>
+        <a href="https://americanindian.si.edu/nk360/informational/native-american-spirit-animal" target="_blank" rel="noopener"><span>02</span><strong>National Museum of the American Indian · Honoring Animal Relatives</strong><b>↗</b><small data-i18n="sourceAnimal">A caution against flattening community-specific relationships into generic labels.</small></a>
+        <a href="https://www.loc.gov/nls/new-materials/book-lists/folklore-and-stories-from-native-american-culture/" target="_blank" rel="noopener"><span>03</span><strong>Library of Congress · Native American folklore and stories</strong><b>↗</b><small data-i18n="sourceLoc">A bibliography that distinguishes the many communities and traditions represented.</small></a>
+      </div>
+      <p class="source-caveat" data-i18n="sourceCaveat">Historical descriptions can reflect their authors’ perspective and period. Future editions will distinguish community-authored sources, primary records, and scholarship.</p>
+    </section>
+
+    <section class="archive-section" id="archive">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow" data-i18n="archiveEyebrow">05 / THE RECOVERED WORKS</p><h2 data-i18n="archiveTitle">Originals, preserved.</h2></div><p data-i18n="archiveNote">The numbered source files remain available in the archive folder. Repaired portal links point to the recovered filenames.</p></div>
+        <div class="archive-grid" id="archiveGrid"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#top"><span class="brand-mark">✳</span><span>WORLD MYSTICISM<br><b>ATLAS</b></span></a><p data-i18n="footer">Recovery Edition · Version 0.1.0<br>Comparative inquiry with care, context, and traceable sources.</p><a href="CHANGELOG.md">CHANGELOG ↗</a></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Native American Mysticism Atlas</title>
+<style>
+:root{
+  --bg:#020617;--card:#020617;--fg:#f9fafb;--muted:#9ca3af;
+  --accent:#fbbf24;--accent-soft:rgba(251,191,36,0.16);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  background:radial-gradient(circle at top,#111827 0,#020617 55%,#000 100%);
+  color:var(--fg);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  padding:1.2rem 0 1.8rem;
+}
+.page{max-width:1140px;margin:0 auto;padding:0 1.2rem;}
+h1,h2,h3{font-weight:600;}
+header{margin-bottom:1.3rem;}
+.hero-title{
+  font-size:clamp(1.9rem,3.6vw,2.5rem);
+  line-height:1.15;
+}
+.hero-title span.core{
+  background:linear-gradient(to right,#22c55e,#38bdf8,#a855f7,#f97316);
+  -webkit-background-clip:text;color:transparent;
+}
+.hero-sub{
+  margin-top:0.45rem;
+  font-size:0.9rem;
+  color:var(--muted);
+  max-width:760px;
+}
+.chips{
+  display:flex;flex-wrap:wrap;gap:0.4rem;
+  margin-top:0.5rem;font-size:0.7rem;
+}
+.chip{
+  padding:0.16rem 0.6rem;
+  border-radius:999px;
+  border:1px solid rgba(148,163,184,0.7);
+  background:rgba(15,23,42,0.96);
+}
+.section-head{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:0.8rem;
+  margin:0.9rem 0 0.4rem;
+}
+.section-head h2{font-size:1.02rem;}
+.section-note{
+  font-size:0.78rem;color:var(--muted);max-width:360px;text-align:right;
+}
+@media(max-width:768px){
+  .section-head{flex-direction:column;align-items:flex-start;}
+  .section-note{text-align:left;}
+}
+.grid-2{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0.9rem;
+}
+.grid-3{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:0.9rem;
+}
+@media(max-width:980px){.grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:720px){
+  .grid-2,.grid-3{grid-template-columns:minmax(0,1fr);}
+}
+.card{
+  border-radius:16px;
+  border:1px solid rgba(148,163,184,0.35);
+  background:radial-gradient(circle at top,rgba(15,23,42,0.96),rgba(2,6,23,0.98));
+  box-shadow:0 16px 38px rgba(15,23,42,0.95);
+  padding:0.9rem 0.95rem 0.95rem;
+  font-size:0.82rem;
+}
+.card h3{font-size:0.96rem;margin-bottom:0.25rem;}
+.card-sub{font-size:0.78rem;color:var(--muted);margin-bottom:0.35rem;}
+.pill-row{display:flex;flex-wrap:wrap;gap:0.28rem;margin-top:0.1rem;}
+.pill{
+  font-size:0.65rem;
+  padding:0.08rem 0.45rem;
+  border-radius:999px;
+  border:1px solid rgba(148,163,184,0.6);
+}
+ul{margin:0.2rem 0 0 0;padding-left:1.05rem;}
+ul li+li{margin-top:0.12rem;}
+.table-wrap{overflow-x:auto;margin-top:0.35rem;}
+table{
+  width:100%;border-collapse:collapse;font-size:0.78rem;min-width:720px;
+}
+th,td{
+  padding:0.32rem 0.45rem;
+  border-bottom:1px solid rgba(30,41,59,0.9);
+  vertical-align:top;
+}
+th{
+  font-size:0.7rem;
+  text-transform:uppercase;
+  letter-spacing:0.08em;
+  color:var(--muted);
+  background:rgba(15,23,42,0.9);
+}
+tr:nth-child(even){background:rgba(15,23,42,0.7);}
+tr:nth-child(odd){background:rgba(15,23,42,0.45);}
+blockquote{
+  margin:0.4rem 0 0;
+  padding-left:0.6rem;
+  border-left:2px solid rgba(148,163,184,0.8);
+  font-size:0.78rem;
+  color:var(--muted);
+  font-style:italic;
+}
+footer{
+  margin-top:1.1rem;
+  border-top:1px solid rgba(15,23,42,0.95);
+  padding-top:0.7rem;
+  font-size:0.72rem;
+  color:var(--muted);
+  text-align:center;
+}
+footer span{color:#e5e7eb;}
+</style>
+</head>
+<body>
+<main class="page">
+
+<header>
+  <div class="hero-title">
+    <span class="core">Native American Mysticism Atlas</span><br/>
+    Land · Spirit · Community
+  </div>
+  <p class="hero-sub">
+    A multi-layer, mobile-first atlas sketching the core structures of Native American mysticism –
+    cosmology, geography, practices, themes – and its resonance with Sufi inner light, Quaker Inner
+    Light, and global mystic traditions.
+  </p>
+  <div class="chips">
+    <span class="chip">Land–Spirit–Community</span>
+    <span class="chip">Vision Quest</span>
+    <span class="chip">Circle &amp; Four Directions</span>
+    <span class="chip">Comparative-ready</span>
+  </div>
+</header>
+
+<section>
+  <div class="section-head">
+    <h2>1. Cosmology – How the World is Seen</h2>
+    <p class="section-note">
+      Not a single system, but recurring patterns across many nations: living land, relational self,
+      and layered spirit world.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-3">
+      <div>
+        <h3>Living Land</h3>
+        <p class="card-sub">Land is not an object; it is a living relation.</p>
+        <ul>
+          <li>Mountains, rivers, plains as beings with spirit.</li>
+          <li>Land is ancestor, teacher, and relative.</li>
+          <li>To harm the land is to wound the web of relations.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Relational Self</h3>
+        <p class="card-sub">“I” is defined by relationships, not isolation.</p>
+        <ul>
+          <li>Personhood includes kin, clan, animal, land, and spirit ties.</li>
+          <li>Identity = “being woven into” the community and place.</li>
+          <li>Responsibility is spiritual, social, and ecological at once.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Layered Spirit World</h3>
+        <p class="card-sub">Visible and invisible are one continuous field.</p>
+        <ul>
+          <li>Ancestors, animal spirits, sky beings, earth beings.</li>
+          <li>Dreams and visions as valid ways of knowing.</li>
+          <li>Ritual maintains balance between layers.</li>
+        </ul>
+      </div>
+    </div>
+    <blockquote>
+      This cosmology naturally resonates with Sufi and other mystic views where the world is a living
+      sign, not a dead backdrop.
+    </blockquote>
+  </article>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>2. Regions &amp; Nations – Many Voices</h2>
+    <p class="section-note">
+      Vast diversity across the Americas; this table is a structural sketch, not an exhaustive list.
+    </p>
+  </div>
+  <article class="card">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Region</th>
+            <th>Example Nations</th>
+            <th>Spiritual Emphases</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Eastern Woodlands</td>
+            <td>Haudenosaunee (Iroquois), Lenape, Wampanoag</td>
+            <td>Longhouse traditions, thanksgiving rituals, treaty wampum, council and consensus.</td>
+          </tr>
+          <tr>
+            <td>Great Plains</td>
+            <td>Lakota, Dakota, Cheyenne, Blackfoot</td>
+            <td>Sun Dance, vision quest, sacred pipe, buffalo as sacred relative.</td>
+          </tr>
+          <tr>
+            <td>Southwest</td>
+            <td>Hopi, Navajo (Diné), Pueblo peoples</td>
+            <td>Kiva ceremonies, corn as sacred life, complex ceremonial calendars.</td>
+          </tr>
+          <tr>
+            <td>Pacific Northwest</td>
+            <td>Haida, Tlingit, Coast Salish</td>
+            <td>Totem poles, potlatch, ocean and forest spirits, salmon cycles.</td>
+          </tr>
+          <tr>
+            <td>Central &amp; South America</td>
+            <td>Maya, Quechua, Aymara</td>
+            <td>Sacred mountains, cosmic calendars, reciprocity with Pachamama (Mother Earth).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>3. Practices &amp; Ritual Forms</h2>
+    <p class="section-note">
+      Core patterns that appear in different ways across nations: circle, journey, offering,
+      song, and ceremony.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-3">
+      <div>
+        <h3>Circle &amp; Four Directions</h3>
+        <p class="card-sub">Space as a sacred geometry of balance.</p>
+        <ul>
+          <li>Ceremonies held in a circle, symbolizing equality and unity.</li>
+          <li>Four directions linked to colors, winds, life stages.</li>
+          <li>Center as place of balance, heart, and presence.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Vision Quest &amp; Fasting</h3>
+        <p class="card-sub">Seeking guidance through solitude and exposure.</p>
+        <ul>
+          <li>Time alone on the land, often with fasting.</li>
+          <li>Dreams, animal encounters, weather patterns read as messages.</li>
+          <li>Return to community with a story and a responsibility.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Song, Drum &amp; Dance</h3>
+        <p class="card-sub">Rhythm as bridge between visible and invisible.</p>
+        <ul>
+          <li>Drums as “heartbeat of the earth.”</li>
+          <li>Group song and dance weave people into one body.</li>
+          <li>Ritual rhythm induces a different quality of awareness.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:0.7rem;">
+      <div>
+        <h3>Offerings &amp; Reciprocity</h3>
+        <p class="card-sub">Nothing is taken without giving back.</p>
+        <ul>
+          <li>Tobacco, cornmeal, or other offerings before hunts or harvests.</li>
+          <li>Reciprocity is spiritual law, not only ethics.</li>
+          <li>Thanksgiving as a daily orientation, not just a yearly event.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Story as Sacred Teaching</h3>
+        <p class="card-sub">Narrative as container of law, memory, and wisdom.</p>
+        <ul>
+          <li>Stories encode ecological and spiritual knowledge.</li>
+          <li>Elders carry stories as living libraries.</li>
+          <li>Hearing a story can be a form of initiation.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>4. Resonances with Sufism &amp; Inner Light Traditions</h2>
+    <p class="section-note">
+      Structural parallels that help comparative reading without erasing differences.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-2">
+      <div>
+        <h3>With Sufism</h3>
+        <p class="card-sub">Inner transformation and love.</p>
+        <ul>
+          <li>World as living sign of the Divine / Great Spirit.</li>
+          <li>Ego must become small to hear the deeper guidance.</li>
+          <li>Heart/center as the place of real seeing.</li>
+          <li>Poetry, song, and story as vehicles of truth.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>With Quaker Inner Light</h3>
+        <p class="card-sub">Inner guidance and communal listening.</p>
+        <ul>
+          <li>Each person can receive direct inner guidance.</li>
+          <li>Silence as a way to listen to Spirit.</li>
+          <li>Circle and council resemble meeting for worship in structure.</li>
+          <li>Equality of souls and emphasis on lived integrity.</li>
+        </ul>
+      </div>
+    </div>
+    <blockquote>
+      These parallels do not mean “same religion,” but show a shared pattern: living land, inner
+      guidance, humility, and a communal way of listening to the sacred.
+    </blockquote>
+  </article>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>5. Timeline Sketch – Very Broad Strokes</h2>
+    <p class="section-note">
+      A structural timeline to situate Native American mysticism inside your wider atlas projects.
+    </p>
+  </div>
+  <article class="card">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Era</th>
+            <th>Very Broad Events</th>
+            <th>Mystic Focus</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Pre-contact</td>
+            <td>Rich diversity of nations across the Americas; cosmologies fully embedded in everyday life.</td>
+            <td>Land–spirit unity, ceremonies woven into hunting, farming, governance.</td>
+          </tr>
+          <tr>
+            <td>Contact &amp; Colonization</td>
+            <td>European arrival, disease, displacement, missions, forced conversion.</td>
+            <td>Resilience and adaptation; hidden practice, syncretic forms.</td>
+          </tr>
+          <tr>
+            <td>19–20th c.</td>
+            <td>Reservations, boarding schools, legal suppression of ceremonies.</td>
+            <td>Survival of teachings through elders, coded stories, underground practice.</td>
+          </tr>
+          <tr>
+            <td>Late 20th c.–Today</td>
+            <td>Legal protection of ceremonies in some regions; cultural revival and activism.</td>
+            <td>Reclaiming language, land, and ceremony; renewed articulation of spiritual teachings.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+</section>
+
+<footer>
+  Native American Mysticism Atlas · <span>Use this as a structural map before diving into specific nations, stories, and practices.</span>
+</footer>
+
+</main>
+</body>
+</html>

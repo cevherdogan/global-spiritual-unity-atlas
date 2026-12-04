@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delhi Türk Sultanlıkları – Siyaset & Sufilik Alt Atlası</title>
+<style>
+:root{
+  --bg:#020617;--card:#020617;--accent:#fbbf24;--accent-soft:rgba(251,191,36,0.18);
+  --accent-strong:#f59e0b;--fg:#f9fafc;--muted:#9ca3af;--border-subtle:rgba(148,163,184,0.4);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  background:radial-gradient(circle at top,#111827 0,#020617 55%,#000 100%);
+  color:var(--fg);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  padding:1.1rem 0 1.5rem;
+}
+.page{max-width:1140px;margin:0 auto;padding:0 1.1rem;}
+h1,h2,h3{font-weight:600;}
+header{
+  position:sticky;top:0;z-index:40;
+  backdrop-filter:blur(18px);
+  background:linear-gradient(to bottom,rgba(15,23,42,0.98),rgba(15,23,42,0.9),transparent);
+  border-bottom:1px solid rgba(30,64,175,0.7);
+  margin-bottom:1rem;
+}
+.header-inner{
+  max-width:1140px;margin:0 auto;
+  padding:0.8rem 1.1rem 0.65rem;
+  display:flex;align-items:center;justify-content:space-between;gap:0.8rem;
+}
+.brand{display:flex;align-items:center;gap:0.75rem;}
+.brand-icon{
+  width:32px;height:32px;border-radius:999px;
+  border:1px solid rgba(248,250,252,0.3);
+  display:inline-flex;align-items:center;justify-content:center;
+  background:
+    radial-gradient(circle at 0 0,#22c55e,transparent 65%),
+    radial-gradient(circle at 100% 0,#38bdf8,transparent 70%),
+    radial-gradient(circle at 50% 110%,#a855f7,transparent 70%);
+  box-shadow:0 0 24px rgba(251,191,36,0.8);
+  font-size:0.9rem;font-weight:700;color:#020617;
+}
+.brand-title{font-size:0.98rem;letter-spacing:0.08em;text-transform:uppercase;}
+.brand-sub{font-size:0.7rem;color:var(--muted);}
+.tagline{font-size:0.7rem;color:var(--muted);max-width:420px;text-align:right;}
+.tagline span{
+  display:inline-flex;align-items:center;gap:0.25rem;
+  padding:0.15rem 0.55rem;border-radius:999px;
+  border:1px solid rgba(148,163,184,0.5);
+  background:radial-gradient(circle at 0 0,rgba(248,250,252,0.08),transparent 70%);
+  font-size:0.68rem;letter-spacing:0.08em;text-transform:uppercase;
+  margin-bottom:0.25rem;
+}
+@media(max-width:768px){.tagline{display:none;}}
+
+.hero{margin-bottom:1.2rem;}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1.1fr);
+  gap:1.4rem;align-items:center;
+}
+@media(max-width:768px){.hero-grid{grid-template-columns:1fr;}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:0.35rem;
+  padding:0.14rem 0.6rem;border-radius:999px;
+  font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--accent);
+  border:1px solid rgba(251,191,36,0.45);background:var(--accent-soft);
+  margin-bottom:0.85rem;
+}
+.eyebrow-dot{
+  width:7px;height:7px;border-radius:999px;
+  background:radial-gradient(circle,#fbbf24 0,#eab308 45%,transparent 75%);
+  box-shadow:0 0 10px rgba(251,191,36,0.9);
+}
+.hero-title{
+  font-size:clamp(1.9rem,4.1vw,2.5rem);
+  line-height:1.2;margin-bottom:0.55rem;
+}
+.hero-title span.core{
+  background:linear-gradient(to right,#22c55e,#38bdf8,#a855f7,#f97316);
+  -webkit-background-clip:text;color:transparent;
+}
+.hero-subtitle{font-size:0.9rem;color:var(--muted);max-width:40rem;margin-bottom:0.8rem;}
+.hero-subtitle strong{color:#e5e7eb;}
+.hero-note{
+  font-size:0.78rem;color:var(--muted);
+  border-left:2px solid rgba(148,163,184,0.7);
+  padding-left:0.65rem;
+}
+.hero-note strong{color:#e5e7eb;}
+
+.card{
+  border-radius:16px;
+  border:1px solid var(--border-subtle);
+  background:radial-gradient(circle at top,rgba(15,23,42,0.92),rgba(2,6,23,0.98));
+  padding:0.9rem 1rem 0.95rem;
+  box-shadow:0 16px 38px rgba(15,23,42,0.95);
+  font-size:0.8rem;
+  margin-bottom:0.9rem;
+}
+.card h2{font-size:0.98rem;margin-bottom:0.35rem;}
+.card h3{font-size:0.9rem;margin:0.4rem 0 0.2rem;}
+.card-sub{font-size:0.76rem;color:var(--muted);margin-bottom:0.45rem;}
+
+.section-header{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:0.75rem;
+  margin:0.4rem 0 0.75rem;
+}
+.section-kicker{font-size:0.75rem;color:var(--muted);max-width:420px;text-align:right;}
+@media(max-width:768px){.section-header{flex-direction:column;align-items:flex-start;}.section-kicker{text-align:left;}}
+
+.grid-2{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0.8rem;
+}
+@media(max-width:840px){.grid-2{grid-template-columns:minmax(0,1fr);}}
+
+.table-wrap{overflow-x:auto;margin-top:0.4rem;}
+table{
+  width:100%;border-collapse:collapse;font-size:0.76rem;
+  min-width:760px;
+}
+th,td{padding:0.32rem 0.45rem;text-align:left;vertical-align:top;}
+th{
+  font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;
+  color:var(--muted);
+  border-bottom:1px solid rgba(55,65,81,0.9);
+}
+tr:nth-child(even){background-color:rgba(15,23,42,0.72);}
+tr:nth-child(odd){background-color:rgba(15,23,42,0.4);}
+td:first-child{font-weight:500;}
+
+.badge{
+  display:inline-flex;align-items:center;gap:0.3rem;
+  font-size:0.7rem;
+  padding:0.16rem 0.6rem;border-radius:999px;
+  border:1px solid rgba(148,163,184,0.6);
+  background:rgba(15,23,42,0.96);
+}
+.badge span.dot{
+  width:6px;height:6px;border-radius:999px;
+  background:radial-gradient(circle,#f97316,transparent 65%);
+}
+.highlight{color:var(--accent-strong);}
+
+blockquote{
+  margin:0.5rem 0 0.1rem;
+  padding-left:0.7rem;
+  border-left:2px solid rgba(148,163,184,0.7);
+  font-size:0.78rem;
+  color:var(--muted);
+  font-style:italic;
+}
+footer{
+  margin-top:0.8rem;border-top:1px solid rgba(15,23,42,0.9);
+  padding-top:0.7rem;font-size:0.7rem;color:var(--muted);text-align:center;
+}
+footer span{color:#e5e7eb;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-icon">DS</div>
+      <div>
+        <div class="brand-title">Delhi Türk Sultanlıkları</div>
+        <div class="brand-sub">Siyaset &amp; Sufilik – Alt Atlas</div>
+      </div>
+    </div>
+    <div class="tagline">
+      <span>Alt Damar · 1206–1526</span>
+      Türk–Moğol askeri elit ile Hindistan’daki Sufi tarikat ağlarının ilk büyük kesişim dönemi.
+    </div>
+  </div>
+</header>
+
+<main class="page">
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Delhi · Türk · Sufî
+      </div>
+      <h1 class="hero-title">
+        <span class="core">Kılıç, Kalem ve Dergâh</span><br/>
+        Delhi Türk Sultanlıklarının siyasi ve tasavvufi dokusu
+      </h1>
+      <p class="hero-subtitle">
+        1206–1526 arası Delhi merkezli Türk hanedanları, <strong>askeri fetih</strong>, 
+        <strong>vergi ve idare</strong> ile <strong>Sufi dergâhları</strong> arasında gerilen
+        bir üçgen kurdu. Bu alt atlas, bu üçgenin nasıl çalıştığını açar.
+      </p>
+      <p class="hero-note">
+        <strong>Okuma niyeti:</strong> “Türkler Hindistan’a geldi” cümlesini,
+        <span class="highlight">kim, nasıl, kiminle ittifak kurdu</span> düzeyine indirip;
+        Sufiliğin burada <strong>yumuşatıcı mı, meşrulaştırıcı mı, dönüştürücü mü</strong> rol oynadığını tartışmak.
+      </p>
+    </div>
+    <aside>
+      <div class="card">
+        <h2>Çok Kısa Kronoloji</h2>
+        <p class="card-sub">Beş ana hanedan ve yanına notlar:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Hanedan</th><th>Yaklaşık Tarih</th><th>Not</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mamluk (Kölemen)</td>
+                <td>1206–1290</td>
+                <td>Kutbuddin Aybek ile başlar; “köle asıllı Türk komutan” damarı.</td>
+              </tr>
+              <tr>
+                <td>Khalji</td>
+                <td>1290–1320</td>
+                <td>Daha karışık etnik yapı; Güney Hindistan’a sert seferler.</td>
+              </tr>
+              <tr>
+                <td>Tughlaq</td>
+                <td>1320–1414</td>
+                <td>Sert vergi, deneysel politikalar; isyanlar, kıtlıklar.</td>
+              </tr>
+              <tr>
+                <td>Sayyid</td>
+                <td>1414–1451</td>
+                <td>Daha zayıf, geçiş dönemi; yerel güç odakları artar.</td>
+              </tr>
+              <tr>
+                <td>Lodi (Afgan)</td>
+                <td>1451–1526</td>
+                <td>Afgan/Pashtun ağırlıklı elit; 1526’da Babür’e yenilerek sahneden çekilir.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:0.45rem;font-size:0.76rem;color:var(--muted);">
+          Bu tablo, daha sonra Babür/Mughal alt atlasıyla yan yana okunmak için tasarlandı.
+        </p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2>Siyaset ve Devlet Yapısı</h2>
+    <p class="section-kicker">
+      Türk–Moğol askeri tekniklerinin Hindistan’a taşınması, ama idare ve vergi düzeninin yerel dokuyu dönüştürmesi.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-2">
+      <div>
+        <h3>Askerî Çekirdek</h3>
+        <p class="card-sub">“Köle” statüsünden “sultan”lığa uzanan bir elit.</p>
+        <ul>
+          <li><strong>Kölemen geleneği:</strong> Aslen Türk veya Türk–Moğol kökenli, sarayda yetiştirilen askeri köle sınıfı.</li>
+          <li><strong>Atlı birlikler:</strong> Orta Asya tipi süvari, sefer ve mobilite üstünlüğü.</li>
+          <li><strong>Gazi söylemi:</strong> Fethe dini meşruiyet kazandıran “gaza” dili; Sufi söylemle zaman zaman çakışır, zaman zaman gerilir.</li>
+        </ul>
+
+        <h3>İdari Yapı</h3>
+        <p class="card-sub">Farsça idare + yerel kast/derebeyler + askerî ikta sistemi.</p>
+        <ul>
+          <li><strong>Dil:</strong> Saray ve bürokraside Farsça; bu, hem Anadolu hem Hindistan’da ortak elit dili.</li>
+          <li><strong>İkta sistemi:</strong> Vergi toplama haklarının askerlere verilmesi; yerel köylüyle bağın bu kanaldan kurulması.</li>
+          <li><strong>Şehirleşme:</strong> Delhi merkezli ama çok çekirdekli; Lahor, Multan, Bengal gibi bölgeler yarı-özerk güç odakları.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Gerilim Hatları</h3>
+        <p class="card-sub">Merkez–taşra, Türk–yerli, Sufi–ulema–saray üçgeni.</p>
+        <ul>
+          <li><strong>Merkez–taşra:</strong> Delhi’den gelen sert vergi ve askeri seferler, yerel yönetici ve köylü için zaman zaman yıkıcı.</li>
+          <li><strong>Türk–yerli:</strong> Saraydaki elit çoğu dışarıdan gelmiş; yerli Hindu/Müslüman elitlerle ilişkiler hep pazarlık hâlinde.</li>
+          <li><strong>Saray–Sufi:</strong> Sufiler bazen saraydan uzak durarak “halkın sesi”ni temsil eder, bazen de meşruiyet sağlayan aracı rolünde.</li>
+        </ul>
+
+        <h3 class="badge"><span class="dot"></span> Dava Dosyası – Devlet vs. Toplum</h3>
+        <p class="card-sub">
+          Bu dönemi, “merkeziyetçi vergi devleti”nin <strong>kısa vadeli askerî başarı</strong> ile 
+          <strong>uzun vadeli toplumsal yorgunluk</strong> üretmesi şeklinde okuyabilirsin.
+          Sufilik bu dosyada hem “ara bulucu”, hem “alternatif merkez” rolünde tanık olarak çağrılabilir.
+        </p>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2>Sufilik ve Tarikat Ağları</h2>
+    <p class="section-kicker">
+      Delhi dönemi, Hint altkıtasındaki Sufiliğin en güçlü kök saldığı dönemlerden biridir.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-2">
+      <div>
+        <h3>Chishtî Tarikatı</h3>
+        <p class="card-sub">“Halk içinde Hakk ile” çizgisi.</p>
+        <ul>
+          <li><strong>Muinuddin Chishti (Ajmer):</strong> Delhi öncesi ama atmosferi hazırlayan figür; türbesi büyük çekim merkezi.</li>
+          <li><strong>Nizamuddin Auliya (Delhi):</strong> Saraydan mesafeli, yoksullar ve sıradan halkla yakın; “Aşk, hizmet ve mütevazılık” vurgusu.</li>
+          <li><strong>Sanat ve müzik:</strong> Qawwali ve zikir müziğinin şehir hafızasına yerleşmesi.</li>
+        </ul>
+
+        <h3>Suhrawardî & Diğer Hatlar</h3>
+        <p class="card-sub">Sarayla daha yakın ilişki kuran, hukuk ve idareyle iç içe Sufiler.</p>
+        <ul>
+          <li><strong>Suhrawardîler:</strong> Bazen saraya daha yakın; fıkıh ve tasavvufu birleştiren çizgi.</li>
+          <li><strong>Yerel şeyhler:</strong> Küçük kasaba ve köylerde, yerel kültle karışan Sufi pratikler.</li>
+          <li><strong>İlerideki Kadirî/Nakşbendî zemin:</strong> Delhi dönemi, Babür günlerinde patlayacak bu iki tarikat için erken zemin oluşturur.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Rol Dağılımı – Saray ve Dergâh</h3>
+        <p class="card-sub">“Meşruiyet mi, muhalefet mi?” sorusunun o dönemki cevapları.</p>
+        <ul>
+          <li><strong>Sarayın beklentisi:</strong> Dergâhların dini meşruiyet ve halk desteği üretmesi.</li>
+          <li><strong>Sufilerin tavrı:</strong> Bazı şeyhler saraya uzak durup adalet söylemini güçlendirir, bazıları sarayla sıcak ilişki kurar.</li>
+          <li><strong>Halkın algısı:</strong> Dergâh, vergi memurundan farklı olarak “dua, adalet, bereket” ile hatırlanır.</li>
+        </ul>
+
+        <h3 class="badge"><span class="dot"></span> Dava Dosyası – Sufiler vs. Saray</h3>
+        <blockquote>
+          “Sultan gücüyle, Sufi sevgisiyle hükmeder; ama halk hangisini gerçek adaletin temsilcisi görür?”
+        </blockquote>
+        <p>
+          Buradaki mahkeme, bugün bile Türkiye, Hindistan, Pakistan gibi ülkelerde
+          <span class="highlight">“tarikat–devlet ilişkisi”</span> tartışmalarının tarihsel arka planını gösterir.
+        </p>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2>Toplum, Dil ve Kültür</h2>
+    <p class="section-kicker">
+      Farsça bürokrasi, yerel diller ve ortaya çıkmaya başlayan Urdu; mimari ve şehir kültürü.
+    </p>
+  </div>
+  <article class="card">
+    <div class="grid-2">
+      <div>
+        <h3>Dil Katmanları</h3>
+        <ul>
+          <li><strong>Farsça:</strong> Devlet ve yüksek kültür dili; Anadolu’daki Osmanlı öncesi beyliklerle aynı dalga.</li>
+          <li><strong>Türkçe:</strong> Ordu ve yönetici sınıfta; ama yazı ve edebiyatta Farsçanın gölgesinde.</li>
+          <li><strong>Yerel diller:</strong> Sanskrit temelli diller, Prakritler, daha sonra Urdu’nun tohumları.</li>
+        </ul>
+
+        <h3>Mimari ve Şehir</h3>
+        <ul>
+          <li><strong>Cami ve türbe:</strong> Türk–İran üslubu ile Hint süsleme motiflerinin karışımı.</li>
+          <li><strong>Kale ve surlar:</strong> Askerî koruma ve vergi kontrolü için stratejik yapılar.</li>
+          <li><strong>Çarşı:</strong> Ticaret, zanaat, esnaf; Sufilerin sık temas ettiği sınıflar.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Günlük Hayatta Sufi Etkisi</h3>
+        <ul>
+          <li><strong>Bayram ve kandil benzeri günler:</strong> Türbe ziyaretleri, adaklar, toplu yemekler.</li>
+          <li><strong>Müzik ve şiir:</strong> İlahi, qawwali, deyiş; tasavvuf dili halkın duygusal kodlarını şekillendirir.</li>
+          <li><strong>Hukuk öncesi adalet algısı:</strong> İnsanlar bazen kaza mahkemesinden çok dergâhın manevi otoritesine güvenir.</li>
+        </ul>
+
+        <h3 class="badge"><span class="dot"></span> Dava Dosyası – Kimlik</h3>
+        <p class="card-sub">
+          Burada sorulacak soru: “Bu dönemde ortaya çıkan ‘Hindustani Müslüman’ kimliği,
+          bugünkü <strong>Hint–Pakistan–Bangladeş</strong> ve hatta <strong>Türkiye</strong> 
+          Müslüman hafızasını nasıl etkiledi?”
+        </p>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section>
+  <div class="section-header">
+    <h2>Türkiye ve Orta Asya’ya Yansıma</h2>
+    <p class="section-kicker">
+      Aynı Orta Asya köklerinden çıkan iki farklı imparatorluk rotası: Anadolu/Osmanlı ve Hindistan/Delhi.
+    </p>
+  </div>
+  <article class="card">
+    <ul>
+      <li><strong>Ortak kök:</strong> Orta Asya göçebe–savaşçı geleneği, Farsça yüksek kültür, İslam’ın Sünni–tasavvufi yorumu.</li>
+      <li><strong>Farklı rotalar:</strong> Bir kol Anadolu’ya ve sonunda Osmanlı’ya, diğeri Hindistan’a ve Delhi/Babür hattına akar.</li>
+      <li><strong>Tarikat kardeşliği:</strong> Kadirî, Rufâî, Nakşbendî, Chishti gibi tarikatlar, farklı bölgelerde farklı ağırlıklarla aynı aileyi temsil eder.</li>
+      <li><strong>Ulus-devlet öncesi dönem:</strong> Bu hatlar, bugünkü “Türk”, “Hintli”, “Pakistanlı” kimliklerinden önceki ortak İslam–tasavvuf coğrafyasını gösterir.</li>
+    </ul>
+    <p style="margin-top:0.45rem;">
+      Senin ileride kurmak istediğin “mahkeme” formatı için bu sayfa,
+      <span class="highlight">“Delhi Türk Sultanlıkları dosyası”</span> olarak düşünülebilir:
+      Siyaset, Sufilik, toplum, kimlik ve bugünkü ulusal anlatılara etkisi burada özetlenmiş durumda.
+    </p>
+  </article>
+</section>
+
+</main>
+
+<footer>
+  Delhi Türk Sultanlıkları Alt Atlası · <span>Bu sayfa, ana Türk–Moğol Hindistan atlasının ilk damarını derinleştirir.</span>
+</footer>
+
+</body>
+</html>

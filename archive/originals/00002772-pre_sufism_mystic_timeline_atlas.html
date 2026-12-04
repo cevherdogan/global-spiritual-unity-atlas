@@ -1,0 +1,606 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pre-Sufism Mystic Timeline Atlas</title>
+<style>
+:root{
+  --bg:#020617;--card:#020617;--fg:#f9fafb;--muted:#9ca3af;
+  --accent:#fbbf24;--accent-soft:rgba(251,191,36,0.16);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  background:radial-gradient(circle at top,#111827 0,#020617 55%,#000 100%);
+  color:var(--fg);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  padding:1.2rem 0 1.8rem;
+}
+.page{max-width:1140px;margin:0 auto;padding:0 1.2rem;}
+h1,h2,h3{font-weight:600;}
+header{margin-bottom:1.3rem;}
+.hero-title{
+  font-size:clamp(1.9rem,3.6vw,2.5rem);
+  line-height:1.15;
+}
+.hero-title span.core{
+  background:linear-gradient(to right,#22c55e,#38bdf8,#a855f7,#f97316);
+  -webkit-background-clip:text;color:transparent;
+}
+.hero-sub{
+  margin-top:0.45rem;
+  font-size:0.9rem;
+  color:var(--muted);
+  max-width:780px;
+}
+.hero-sub strong{color:#e5e7eb;}
+.chips{
+  display:flex;flex-wrap:wrap;gap:0.4rem;
+  margin-top:0.5rem;font-size:0.7rem;
+}
+.chip{
+  padding:0.16rem 0.6rem;
+  border-radius:999px;
+  border:1px solid rgba(148,163,184,0.7);
+  background:rgba(15,23,42,0.96);
+}
+.section-head{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:0.8rem;
+  margin:0.9rem 0 0.4rem;
+}
+.section-head h2{font-size:1.02rem;}
+.section-note{
+  font-size:0.78rem;color:var(--muted);max-width:360px;text-align:right;
+}
+@media(max-width:768px){
+  .section-head{flex-direction:column;align-items:flex-start;}
+  .section-note{text-align:left;}
+}
+
+/* Timeline */
+.timeline{
+  position:relative;
+  margin-top:0.6rem;
+  padding-left:1.2rem;
+}
+.timeline::before{
+  content:"";
+  position:absolute;
+  left:0.35rem;
+  top:0;
+  bottom:0;
+  width:2px;
+  background:linear-gradient(to bottom,rgba(148,163,184,0.9),rgba(30,64,175,0.4));
+}
+.node{
+  position:relative;
+  margin-bottom:0.9rem;
+}
+.node:last-child{margin-bottom:0;}
+.dot{
+  position:absolute;
+  left:-0.02rem;
+  top:0.25rem;
+  width:0.7rem;
+  height:0.7rem;
+  border-radius:999px;
+  background:radial-gradient(circle at 30% 30%,#facc15,#eab308);
+  box-shadow:0 0 0 4px rgba(250,204,21,0.15);
+}
+.card{
+  margin-left:1.2rem;
+  border-radius:14px;
+  border:1px solid rgba(148,163,184,0.35);
+  background:radial-gradient(circle at top,rgba(15,23,42,0.96),rgba(2,6,23,0.98));
+  box-shadow:0 16px 38px rgba(15,23,42,0.95);
+  padding:0.85rem 0.95rem 0.95rem;
+  font-size:0.82rem;
+}
+.card-era{
+  font-size:0.74rem;
+  text-transform:uppercase;
+  letter-spacing:0.08em;
+  color:var(--muted);
+  margin-bottom:0.15rem;
+}
+.card h3{
+  font-size:0.96rem;
+  margin-bottom:0.2rem;
+}
+.card-sub{
+  font-size:0.78rem;
+  color:var(--muted);
+  margin-bottom:0.3rem;
+}
+.grid-2{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0.6rem;
+}
+@media(max-width:720px){
+  .grid-2{grid-template-columns:minmax(0,1fr);}
+}
+ul{margin:0.18rem 0 0 0;padding-left:1.05rem;}
+ul li+li{margin-top:0.1rem;}
+.pill-row{display:flex;flex-wrap:wrap;gap:0.28rem;margin-top:0.16rem;}
+.pill{
+  font-size:0.65rem;
+  padding:0.08rem 0.45rem;
+  border-radius:999px;
+  border:1px solid rgba(148,163,184,0.6);
+}
+blockquote{
+  margin:0.4rem 0 0;
+  padding-left:0.6rem;
+  border-left:2px solid rgba(148,163,184,0.8);
+  font-size:0.78rem;
+  color:var(--muted);
+  font-style:italic;
+}
+.table-wrap{overflow-x:auto;margin-top:0.35rem;}
+table{
+  width:100%;border-collapse:collapse;font-size:0.78rem;min-width:620px;
+}
+th,td{
+  padding:0.32rem 0.45rem;
+  border-bottom:1px solid rgba(30,41,59,0.9);
+  vertical-align:top;
+}
+th{
+  font-size:0.7rem;
+  text-transform:uppercase;
+  letter-spacing:0.08em;
+  color:var(--muted);
+  background:rgba(15,23,42,0.9);
+}
+tr:nth-child(even){background:rgba(15,23,42,0.7);}
+tr:nth-child(odd){background:rgba(15,23,42,0.45);}
+footer{
+  margin-top:1.1rem;
+  border-top:1px solid rgba(15,23,42,0.95);
+  padding-top:0.7rem;
+  font-size:0.72rem;
+  color:var(--muted);
+  text-align:center;
+}
+footer span{color:#e5e7eb;}
+</style>
+</head>
+<body>
+<main class="page">
+
+<header>
+  <div class="hero-title">
+    <span class="core">Pre-Sufism Mystic Timeline Atlas</span><br/>
+    From Ancient Inner Paths to Sufi Love &amp; Nûr
+  </div>
+  <p class="hero-sub">
+    A chronological map of <strong>“Sufism-like” inner paths before Christianity</strong> –
+    from Mesopotamia, Egypt, Iran and India to Central Asian shamanism and early Near Eastern
+    esoteric groups – ending at the threshold where historical Sufism appears.
+  </p>
+  <div class="chips">
+    <span class="chip">Chronological</span>
+    <span class="chip">Region-based</span>
+    <span class="chip">Sufism precursors</span>
+    <span class="chip">Comparative-ready</span>
+  </div>
+</header>
+
+<section>
+  <div class="section-head">
+    <h2>1. Timeline – From Earliest Inner Paths to Sufism</h2>
+    <p class="section-note">
+      Each node = an era where “inner, love-based, ego-transcending” practice appears in a way
+      that resonates structurally with Sufi tasavvuf.
+    </p>
+  </div>
+
+  <div class="timeline">
+
+    <div class="node">
+      <div class="dot"></div>
+      <article class="card">
+        <div class="card-era">c. 3000–2000 BCE · Mesopotamia</div>
+        <h3>Temple Mysticism in Sumer &amp; Akkad</h3>
+        <p class="card-sub">
+          Early city-temple cultures along the Tigris–Euphrates develop not only public cults but
+          also inner temple disciplines for priests and initiates.
+        </p>
+        <div class="grid-2">
+          <div>
+            <strong>Core features</strong>
+            <ul>
+              <li>Ritual purity and moral discipline as precondition to “stand before the god.”</li>
+              <li>Use of repetitive hymns → early “mantra-like” recitations.</li>
+              <li>Night vigils and isolated temple spaces for encounters with the divine.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Sufi resonance</strong>
+            <ul>
+              <li>Idea that the heart must be purified before real nearness is possible.</li>
+              <li>Use of repetitive sacred phrases → structural ancestor of <em>zikr</em>.</li>
+              <li>Temple inner room ↔ later “inner heart” chamber in Sufi language.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Mesopotamia</span>
+          <span class="pill">Temple mysticism</span>
+          <span class="pill">Early recitation</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="node">
+      <div class="dot"></div>
+      <article class="card">
+        <div class="card-era">c. 2500–1000 BCE · Ancient Egypt</div>
+        <h3>Egyptian &amp; Hermetic Inner Ascent</h3>
+        <p class="card-sub">
+          Egyptian funerary and temple texts describe the soul’s ascent through realms, guided by
+          hidden wisdom – later echoed in Hermetic writings (attributed to Hermes Trismegistus).
+        </p>
+        <div class="grid-2">
+          <div>
+            <strong>Core features</strong>
+            <ul>
+              <li>Layered cosmos; the soul travels through gates and tests.</li>
+              <li>Emphasis on purity of heart (“weighing of the heart” mythos).</li>
+              <li>Disciplined priestly training with secret knowledge.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Sufi resonance</strong>
+            <ul>
+              <li>Inner ascent through “stations” (<em>maqāmāt</em>) and “states” (<em>aḥwāl</em>).</li>
+              <li>Purified heart as central spiritual organ.</li>
+              <li>Transmission of wisdom from master to disciple.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Egypt</span>
+          <span class="pill">Hermetic</span>
+          <span class="pill">Soul ascent</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="node">
+      <div class="dot"></div>
+      <article class="card">
+        <div class="card-era">c. 1500–500 BCE · Iranian Plateau</div>
+        <h3>Zoroastrian Light &amp; Moral Purification</h3>
+        <p class="card-sub">
+          Zoroastrianism centers on the struggle between light and darkness, truth and the lie,
+          with strong emphasis on ethical purification as spiritual path.
+        </p>
+        <div class="grid-2">
+          <div>
+            <strong>Core features</strong>
+            <ul>
+              <li>Ahura Mazda as source of light and truth.</li>
+              <li>Inner battle between good and evil thoughts, words, deeds.</li>
+              <li>Fire as symbol of divine light and clarity.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Sufi resonance</strong>
+            <ul>
+              <li>Themes of <em>nûr</em> (light) as divine presence in the heart.</li>
+              <li>Continuous moral self-auditing resembles Sufi self-accounting (<em>muḥāsaba</em>).</li>
+              <li>Sharp emphasis on sincerity and truthfulness as spiritual core.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Iran</span>
+          <span class="pill">Zoroastrian</span>
+          <span class="pill">Light vs. darkness</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="node">
+      <div class="dot"></div>
+      <article class="card">
+        <div class="card-era">c. 1500–500 BCE · India</div>
+        <h3>Vedic → Upanishadic → Early Bhakti Currents</h3>
+        <p class="card-sub">
+          Indian thought moves from ritual focus to interior realization of the Self and then into
+          love-devotion to the Divine in early Bhakti movements.
+        </p>
+        <div class="grid-2">
+          <div>
+            <strong>Core features</strong>
+            <ul>
+              <li>Upanishads: identity of Atman and Brahman (inner Self = ultimate reality).</li>
+              <li>Early contemplative practices: meditation, mantra, renunciation.</li>
+              <li>Bhakti: loving devotion to a personal God (Krishna, Rama, etc.).</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Sufi resonance</strong>
+            <ul>
+              <li>Parallel to Sufi <em>fanā</em>: ego dissolves into the Beloved.</li>
+              <li>Bhakti’s love-language strongly resembles Sufi poetry of love.</li>
+              <li>Ascetic and contemplative techniques mirror Sufi retreats and zikr.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span class="pill">India</span>
+          <span class="pill">Upanishad</span>
+          <span class="pill">Bhakti</span>
+          <span classpill>Love mysticism</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="node">
+      <div class="dot"></div>
+      <article class="card">
+        <div class="card-era">c. 1500–200 BCE · Central Asia &amp; Steppe</div>
+        <h3>Tengri &amp; Central Asian Shamanic Currents</h3>
+        <p class="card-sub">
+          Among Turkic and Central Asian peoples, sky-centered faith (Tengri) and shamanic practice
+          emphasize ecstatic states and journeys between worlds.
+        </p>
+        <div class="grid-2">
+          <div>
+            <strong>Core features</strong>
+            <ul>
+              <li>Sky God Tengri as overarching, often singular high deity.</li>
+              <li>Shaman as mediator between visible and invisible realms.</li>
+              <li>Drumming, chanting, and movement to enter trance states.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Sufi resonance</strong>
+            <ul>
+              <li>Early matrix for Turkic Sufism’s rhythm, music, and ecstatic elements.</li>
+              <li>Idea of journeying between “worlds” parallels Sufi spiritual stations.</li>
+              <li>Later Sufi orders in Turkic lands inherit and refine this ecstatic energy.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Central Asia</span>
+          <span class="pill">Tengri</span>
+          <span class="pill">Shamanism</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="node">
+      <div class="dot"></div>
+      <article class="card">
+        <div class="card-era">c. 600–200 BCE · Eastern Mediterranean</div>
+        <h3>Orphic &amp; Pythagorean Inner Disciplines</h3>
+        <p class="card-sub">
+          Greek mystery and philosophical schools cultivate disciplined inner life, purification,
+          and harmony with cosmic order.
+        </p>
+        <div class="grid-2">
+          <div>
+            <strong>Core features</strong>
+            <ul>
+              <li>Orphic focus on purification of the soul and post-mortem destiny.</li>
+              <li>Pythagorean life rules: silence, vegetarianism, communal discipline.</li>
+              <li>Number and harmony as reflections of deeper order.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Sufi resonance</strong>
+            <ul>
+              <li>Nafs (ego) discipline and ethical purification in Sufism.</li>
+              <li>Silent discipline echoes Sufi emphasis on <em>samt</em> (silence).</li>
+              <li>Idea of the universe as ordered signs matches Sufi reading of creation.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Greece</span>
+          <span class="pill">Orphic</span>
+          <span class="pill">Pythagorean</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="node">
+      <div class="dot"></div>
+      <article class="card">
+        <div class="card-era">c. 200 BCE–100 CE · Levant &amp; Judea</div>
+        <h3>Essene &amp; Early Gnostic Currents</h3>
+        <p class="card-sub">
+          Semi-monastic communities and esoteric groups around the Dead Sea and the Eastern
+          Mediterranean cultivate inner knowledge (<em>gnosis</em>) and communal purity.
+        </p>
+        <div class="grid-2">
+          <div>
+            <strong>Core features</strong>
+            <ul>
+              <li>Communal life with strict rules and ritual washings.</li>
+              <li>Expectation of a coming transformative figure or age.</li>
+              <li>Hidden, inner meaning of scripture emphasized.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Sufi resonance</strong>
+            <ul>
+              <li>Parallel to later <em>ṭarīqa</em> (path) communities with strong inner discipline.</li>
+              <li>Emphasis on batin (inner meaning) of revelation.</li>
+              <li>Messianic expectation resonates with some Sufi eschatology.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Levant</span>
+          <span class="pill">Essene</span>
+          <span class="pill">Gnostic</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="node">
+      <div class="dot"></div>
+      <article class="card">
+        <div class="card-era">1st–6th c. CE · Late Antiquity</div>
+        <h3>Late Antique Mystical Synthesis</h3>
+        <p class="card-sub">
+          Jewish, Christian, Gnostic, Hermetic, and Neoplatonic currents mix across the
+          Mediterranean, producing a rich “pre-Sufi” environment of inner paths.
+        </p>
+        <div class="grid-2">
+          <div>
+            <strong>Core features</strong>
+            <ul>
+              <li>Neoplatonism: ascent of the soul to the One.</li>
+              <li>Christian desert monasticism: solitude, fasting, ceaseless prayer.</li>
+              <li>Continuing presence of Hermetic and Gnostic writings.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Sufi resonance</strong>
+            <ul>
+              <li>Language of “One” and emanation echoes in some Sufi metaphysics.</li>
+              <li>Monastic practices parallel Sufi retreats, vigils, and fasting.</li>
+              <li>Many early Muslim thinkers inherit this Late Antique intellectual world.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Late Antiquity</span>
+          <span class="pill">Neoplatonism</span>
+          <span class="pill">Desert monastics</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="node">
+      <div class="dot"></div>
+      <article class="card">
+        <div class="card-era">7th–10th c. CE · Early Islamic World</div>
+        <h3>From Early Zuhd &amp; Ascetics to Recognizable Sufism</h3>
+        <p class="card-sub">
+          After the rise of Islam, early ascetics (<em>zuhhād</em>) focus on poverty, humility,
+          and love of God; from this matrix, named Sufism (<em>taṣawwuf</em>) emerges.
+        </p>
+        <div class="grid-2">
+          <div>
+            <strong>Core features</strong>
+            <ul>
+              <li>Early figures: Hasan al-Basri, Rābiʿa al-ʿAdawiyya (divine love).</li>
+              <li>Shift from external law alone to inner states and love.</li>
+              <li>Development of technical vocabulary: <em>fanāʾ</em>, <em>baqāʾ</em>, <em>maqām</em>, <em>ḥāl</em>.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Why this is a “pivot point”</strong>
+            <ul>
+              <li>Many older currents (Iranian, Greek, Hermetic, Indian) now meet Islamic monotheism.</li>
+              <li>Sufism crystallizes as a named, self-conscious inner path.</li>
+              <li>Later Central Asian, Persian, Turkish and Indian Sufism will layer on top of this base.</li>
+            </ul>
+          </div>
+        </div>
+        <blockquote>
+          In this sense, Sufism is not the “start” of inner paths, but a historical crystallization
+          where multiple ancient mystic streams find a new, Islamic, love-centered form.
+        </blockquote>
+        <div class="pill-row">
+          <span class="pill">Early Islam</span>
+          <span class="pill">Ascetics</span>
+          <span class="pill">Named Sufism</span>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="section-head">
+    <h2>2. Compact Comparison Table</h2>
+    <p class="section-note">
+      Quick cross-view: region, key theme, and what it contributes to the later Sufi “grammar”.
+    </p>
+  </div>
+  <article class="card">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Era / Region</th>
+            <th>Tradition</th>
+            <th>Key Inner Theme</th>
+            <th>Later Sufi Echo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>3000–2000 BCE · Mesopotamia</td>
+            <td>Temple mysticism</td>
+            <td>Purity &amp; repetitive sacred recitation</td>
+            <td>Zikr structure; purified heart before nearness</td>
+          </tr>
+          <tr>
+            <td>2500–1000 BCE · Egypt</td>
+            <td>Hermetic / priestly</td>
+            <td>Soul ascent, heart weighed, inner tests</td>
+            <td>Maqāmāt / aḥwāl; inner stations and trials</td>
+          </tr>
+          <tr>
+            <td>1500–500 BCE · Iran</td>
+            <td>Zoroastrian</td>
+            <td>Light vs. darkness, moral purification</td>
+            <td>Nûr language; muḥāsaba and ethical self-watch</td>
+          </tr>
+          <tr>
+            <td>1500–500 BCE · India</td>
+            <td>Upanishad / Bhakti</td>
+            <td>Ego dissolution, divine love, meditation</td>
+            <td>Fanā; love poetry; contemplative Sufi practice</td>
+          </tr>
+          <tr>
+            <td>1500–200 BCE · Central Asia</td>
+            <td>Tengri / shamanic</td>
+            <td>Ecstatic journey, sky God, trance</td>
+            <td>Ecstatic zikr, sema, “journey” language</td>
+          </tr>
+          <tr>
+            <td>600–200 BCE · Greece</td>
+            <td>Orphic / Pythagorean</td>
+            <td>Nafs-like discipline, cosmic harmony</td>
+            <td>Ethical refinement; cosmos as signs of the Real</td>
+          </tr>
+          <tr>
+            <td>200 BCE–100 CE · Levant</td>
+            <td>Essene / Gnostic</td>
+            <td>Inner knowledge, communal purity</td>
+            <td>Tarīqa-like communities; bāṭin focus</td>
+          </tr>
+          <tr>
+            <td>1st–6th c. CE · Mediterranean</td>
+            <td>Neoplatonic / monastic</td>
+            <td>Ascent to the One, desert asceticism</td>
+            <td>Unity metaphysics; Sufi retreat &amp; fasting</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+</section>
+
+<footer>
+  Pre-Sufism Mystic Timeline Atlas · <span>Use this as a backbone when you later build deeper regional or thematic atlases.</span>
+</footer>
+
+</main>
+</body>
+</html>

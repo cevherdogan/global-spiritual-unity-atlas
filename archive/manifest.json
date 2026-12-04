@@ -1,0 +1,283 @@
+{
+  "release": "0.1.0",
+  "source_directory": "/Users/cevherdogan/github/master/v3/html3jpgs",
+  "preservation_note": "Original source files on the MacBook were read-only. Archive copies preserve source content except for repaired relative hrefs.",
+  "files": [
+    {
+      "filename": "00002752-world_mysticism_atlas.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002752-world_mysticism_atlas.html",
+      "source_bytes": 18085,
+      "source_sha256": "af26fc2ea18c906c609a408eb84918eb34eb674bb3f02293adf48ab29977110c",
+      "archive_bytes": 18085,
+      "archive_sha256": "af26fc2ea18c906c609a408eb84918eb34eb674bb3f02293adf48ab29977110c",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002753-world_mysticism_atlas_12_tr.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002753-world_mysticism_atlas_12_tr.html",
+      "source_bytes": 18306,
+      "source_sha256": "634452354195355241ebda949e067ec820b09948cc0500b537abaa03736add0e",
+      "archive_bytes": 18306,
+      "archive_sha256": "634452354195355241ebda949e067ec820b09948cc0500b537abaa03736add0e",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002757-turk_mogol_hindistan_atlasi.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002757-turk_mogol_hindistan_atlasi.html",
+      "source_bytes": 3567,
+      "source_sha256": "50bf38ce9cd8779530a2bfc28fa9778e55bcc8e2594081c18e56dee8943b8efe",
+      "archive_bytes": 3567,
+      "archive_sha256": "50bf38ce9cd8779530a2bfc28fa9778e55bcc8e2594081c18e56dee8943b8efe",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002758-delhi_sultanligi.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002758-delhi_sultanligi.html",
+      "source_bytes": 17764,
+      "source_sha256": "8f85a63b09225e23933f6ff35f7701995a15ed1c32d97f6568a0d529c779c7a3",
+      "archive_bytes": 17764,
+      "archive_sha256": "8f85a63b09225e23933f6ff35f7701995a15ed1c32d97f6568a0d529c779c7a3",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002759-babur_imparatorlugu_full.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002759-babur_imparatorlugu_full.html",
+      "source_bytes": 4283,
+      "source_sha256": "88cf641dc6558e349400e927859569d328d17c0513d98d1e3373a6a9ffc62aa0",
+      "archive_bytes": 4283,
+      "archive_sha256": "88cf641dc6558e349400e927859569d328d17c0513d98d1e3373a6a9ffc62aa0",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002760-babur_turkiye_pakistan_karsilastirma.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002760-babur_turkiye_pakistan_karsilastirma.html",
+      "source_bytes": 8811,
+      "source_sha256": "2fb39df1685ccc3c5c263e9df624347cf306e2e4c7e9ab7aaa1c08026d28ac9b",
+      "archive_bytes": 8811,
+      "archive_sha256": "2fb39df1685ccc3c5c263e9df624347cf306e2e4c7e9ab7aaa1c08026d28ac9b",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002761-nehru_alt_atlas.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002761-nehru_alt_atlas.html",
+      "source_bytes": 4139,
+      "source_sha256": "81a09798d6a2d2c3ec0cec35a3c5fb22c0089da8bb2013fb4cd26421aa1d61c4",
+      "archive_bytes": 4139,
+      "archive_sha256": "81a09798d6a2d2c3ec0cec35a3c5fb22c0089da8bb2013fb4cd26421aa1d61c4",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002762-hindistan_uc_atlas_portal.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002762-hindistan_uc_atlas_portal.html",
+      "source_bytes": 2189,
+      "source_sha256": "dee7fec1ce64ccee620dd2eacbf5368b001a1c2269b33eb7be2ad3960e010c92",
+      "archive_bytes": 2217,
+      "archive_sha256": "17e9fd0de1e931d57f93a62f9b2aaa3c8aca4184d3765fb130bdda8413e69bd5",
+      "link_repairs": [
+        {
+          "from": "delhi_alt_atlas.html",
+          "to": "00002758-delhi_sultanligi.html"
+        },
+        {
+          "from": "babur_imparatorlugu_full.html",
+          "to": "00002759-babur_imparatorlugu_full.html"
+        },
+        {
+          "from": "nehru_alt_atlas.html",
+          "to": "00002761-nehru_alt_atlas.html"
+        }
+      ]
+    },
+    {
+      "filename": "00002763-dunya_sufilik_haritasi_bawa.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002763-dunya_sufilik_haritasi_bawa.html",
+      "source_bytes": 17838,
+      "source_sha256": "1580fd50d3c5e5eb00efd954a69de5b93445904a355fbec7b5f0a3d0ceca8586",
+      "archive_bytes": 17838,
+      "archive_sha256": "1580fd50d3c5e5eb00efd954a69de5b93445904a355fbec7b5f0a3d0ceca8586",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002764-world_sufism_map_bawa_english.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002764-world_sufism_map_bawa_english.html",
+      "source_bytes": 6261,
+      "source_sha256": "96f4239f3cd9af0502a6ef3cc35963f1b6b61b7576d4bca1aa0bfff342242229",
+      "archive_bytes": 6261,
+      "archive_sha256": "96f4239f3cd9af0502a6ef3cc35963f1b6b61b7576d4bca1aa0bfff342242229",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002765-global_mystic_traditions_portal.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002765-global_mystic_traditions_portal.html",
+      "source_bytes": 8859,
+      "source_sha256": "40ef67e7c1ab8922d730e2e3ae079868986f8d92a11de4b18c998551566fc0b9",
+      "archive_bytes": 8886,
+      "archive_sha256": "19ad7e5317af353e7c813241b23baeec98f7739b27ebe8fb961cfff8249efb40",
+      "link_repairs": [
+        {
+          "from": "hindistan_uc_atlas_portal.html",
+          "to": "00002762-hindistan_uc_atlas_portal.html"
+        },
+        {
+          "from": "dunya_sufilik_haritasi_bawa.html",
+          "to": "00002763-dunya_sufilik_haritasi_bawa.html"
+        },
+        {
+          "from": "world_sufism_map_bawa_english.html",
+          "to": "00002764-world_sufism_map_bawa_english.html"
+        }
+      ]
+    },
+    {
+      "filename": "00002766-quaker_sufi_inner_light_atlas.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002766-quaker_sufi_inner_light_atlas.html",
+      "source_bytes": 4816,
+      "source_sha256": "f0d20ea616b309f1e04fe8c57cf07ccc49e255328ff299b644ccb6f296f6a898",
+      "archive_bytes": 4816,
+      "archive_sha256": "f0d20ea616b309f1e04fe8c57cf07ccc49e255328ff299b644ccb6f296f6a898",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002767-world_mysticism_12_traditions_hub.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002767-world_mysticism_12_traditions_hub.html",
+      "source_bytes": 11730,
+      "source_sha256": "2d0a20509045ccac98d74ad029c157b481d305c048f41ff7d0eb7c06579fd0b2",
+      "archive_bytes": 11730,
+      "archive_sha256": "2d0a20509045ccac98d74ad029c157b481d305c048f41ff7d0eb7c06579fd0b2",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002768-native_american_mysticism_atlas.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002768-native_american_mysticism_atlas.html",
+      "source_bytes": 13005,
+      "source_sha256": "25560fdc39c230f34f74fe43167b5fdece64179e7ddd28b97442cc8714494a4d",
+      "archive_bytes": 13005,
+      "archive_sha256": "25560fdc39c230f34f74fe43167b5fdece64179e7ddd28b97442cc8714494a4d",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002769-bahai_mysticism_world_unity_atlas.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002769-bahai_mysticism_world_unity_atlas.html",
+      "source_bytes": 13778,
+      "source_sha256": "2bd991bfe53b5a5de2a88898946d44f146dd3a72272eb3ad6028de50f633095e",
+      "archive_bytes": 13778,
+      "archive_sha256": "2bd991bfe53b5a5de2a88898946d44f146dd3a72272eb3ad6028de50f633095e",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002770-global_mystic_traditions_portal.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002770-global_mystic_traditions_portal.html",
+      "source_bytes": 10502,
+      "source_sha256": "a62f70ee48eaec92e4dd380df85c8853077431571f356a43df10ea2b9021069e",
+      "archive_bytes": 10556,
+      "archive_sha256": "17a9143220e324c468cc77ce96a689ad83645c0d830857683a248732c6860ec9",
+      "link_repairs": [
+        {
+          "from": "hindistan_uc_atlas_portal.html",
+          "to": "00002762-hindistan_uc_atlas_portal.html"
+        },
+        {
+          "from": "dunya_sufilik_haritasi_bawa.html",
+          "to": "00002763-dunya_sufilik_haritasi_bawa.html"
+        },
+        {
+          "from": "world_sufism_map_bawa_english.html",
+          "to": "00002764-world_sufism_map_bawa_english.html"
+        },
+        {
+          "from": "quaker_sufi_inner_light_atlas.html",
+          "to": "00002766-quaker_sufi_inner_light_atlas.html"
+        },
+        {
+          "from": "world_mysticism_12_traditions_hub.html",
+          "to": "00002767-world_mysticism_12_traditions_hub.html"
+        },
+        {
+          "from": "bahai_mysticism_world_unity_atlas.html",
+          "to": "00002769-bahai_mysticism_world_unity_atlas.html"
+        }
+      ]
+    },
+    {
+      "filename": "00002771-modern_unity_movements_hub.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002771-modern_unity_movements_hub.html",
+      "source_bytes": 10222,
+      "source_sha256": "e72a1c3b47f3fa637fc0756dcbe248ac68ded041ce8621e32a68d22662c5a00e",
+      "archive_bytes": 10276,
+      "archive_sha256": "85307b56b57755493a74a70c806d9d642cd3a1ff2ef8b29cc437473e50b4a2ad",
+      "link_repairs": [
+        {
+          "from": "dunya_sufilik_haritasi_bawa.html",
+          "to": "00002763-dunya_sufilik_haritasi_bawa.html"
+        },
+        {
+          "from": "world_sufism_map_bawa_english.html",
+          "to": "00002764-world_sufism_map_bawa_english.html"
+        },
+        {
+          "from": "quaker_sufi_inner_light_atlas.html",
+          "to": "00002766-quaker_sufi_inner_light_atlas.html"
+        },
+        {
+          "from": "world_mysticism_12_traditions_hub.html",
+          "to": "00002767-world_mysticism_12_traditions_hub.html"
+        },
+        {
+          "from": "native_american_mysticism_atlas.html",
+          "to": "00002768-native_american_mysticism_atlas.html"
+        },
+        {
+          "from": "bahai_mysticism_world_unity_atlas.html",
+          "to": "00002769-bahai_mysticism_world_unity_atlas.html"
+        }
+      ]
+    },
+    {
+      "filename": "00002772-pre_sufism_mystic_timeline_atlas.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002772-pre_sufism_mystic_timeline_atlas.html",
+      "source_bytes": 21188,
+      "source_sha256": "fa90994a65e7aed9f3a1d0bb8436ac7d5ab56d3c826634381e1df5a5ba89e497",
+      "archive_bytes": 21188,
+      "archive_sha256": "fa90994a65e7aed9f3a1d0bb8436ac7d5ab56d3c826634381e1df5a5ba89e497",
+      "link_repairs": []
+    },
+    {
+      "filename": "00002773-modern_unity_movements_hub.html",
+      "source_path": "/Users/cevherdogan/github/master/v3/html3jpgs/00002773-modern_unity_movements_hub.html",
+      "source_bytes": 11383,
+      "source_sha256": "43d47d824f48731d7f3ac2c9ea529ffca4f95c66d8314eb99bbd24cd30eae6de",
+      "archive_bytes": 11446,
+      "archive_sha256": "45e1a21a8a0793bf8a1e6ca096ba3b55f9011049563df45fdbdb6bada6540ab4",
+      "link_repairs": [
+        {
+          "from": "dunya_sufilik_haritasi_bawa.html",
+          "to": "00002763-dunya_sufilik_haritasi_bawa.html"
+        },
+        {
+          "from": "world_sufism_map_bawa_english.html",
+          "to": "00002764-world_sufism_map_bawa_english.html"
+        },
+        {
+          "from": "quaker_sufi_inner_light_atlas.html",
+          "to": "00002766-quaker_sufi_inner_light_atlas.html"
+        },
+        {
+          "from": "world_mysticism_12_traditions_hub.html",
+          "to": "00002767-world_mysticism_12_traditions_hub.html"
+        },
+        {
+          "from": "native_american_mysticism_atlas.html",
+          "to": "00002768-native_american_mysticism_atlas.html"
+        },
+        {
+          "from": "bahai_mysticism_world_unity_atlas.html",
+          "to": "00002769-bahai_mysticism_world_unity_atlas.html"
+        },
+        {
+          "from": "pre_sufism_mystic_timeline_atlas.html",
+          "to": "00002772-pre_sufism_mystic_timeline_atlas.html"
+        }
+      ]
+    }
+  ]
+}
