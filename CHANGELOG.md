@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased · Membership foundation draft
+
+- Added bilingual Explorer, Member, and Researcher plan comparison and account funnel; Stripe remains an explicit no-payment placeholder.
+- Added PHP/SQLite session API with password hashing, CSRF checks, login throttling, private database storage, and server-side feature gates.
+- Added separate member/editor/admin roles; editor and admin grants are restricted to a host-side CLI and written to an audit log.
+- Kept all recovered works and community-specific atlas content public. No prices, paid entitlements, or checkout are active.
+
 ## 0.1.1 — 2026-12-04
 
 - Added a distinct, soft color field to each of the 12 tradition tiles.

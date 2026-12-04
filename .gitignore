@@ -1,0 +1,6 @@
+# Runtime user data and signing material must stay outside the public repository.
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+app.key

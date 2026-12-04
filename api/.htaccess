@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(cli\.php|.*\.sqlite3.*|.*\.key)$">
+  Require all denied
+</FilesMatch>

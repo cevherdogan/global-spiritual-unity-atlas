@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore open atlas access and future member research tools.">
+  <title>Membership · World Mysticism Atlas</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="membership.css">
+  <script src="membership.js" defer></script>
+</head>
+<body class="membership-page">
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">✳</span><span>WORLD MYSTICISM<br><b>ATLAS</b></span></a>
+    <nav aria-label="Main navigation"><a href="index.html#map" data-t="map">Map</a><a href="index.html#traditions" data-t="traditions">Traditions</a><a href="index.html#archive" data-t="archive">Archive</a></nav>
+    <div class="language-switch" role="group" aria-label="Language"><button type="button" data-language="en" aria-pressed="true" class="active">EN</button><button type="button" data-language="tr" aria-pressed="false">TR</button></div>
+  </header>
+  <main>
+    <section class="member-hero wrap">
+      <p class="eyebrow" data-t="eyebrow">OPEN ATLAS · MEMBER TOOLS IN DEVELOPMENT</p>
+      <h1 data-t="title">Explore openly.<br><em>Research with care.</em></h1>
+      <p class="member-lead" data-t="lead">The map, comparison method, and recovered archive stay open. Membership is for private research tools that support careful, source-led exploration.</p>
+      <a class="button" href="#plans" data-t="seePlans">Explore membership</a>
+      <p class="open-note" data-t="openNote">No tradition, archive page, or community-specific sacred knowledge is placed behind a paywall.</p>
+    </section>
+
+    <section class="membership-plans" id="plans">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow" data-t="plansEyebrow">MEMBERSHIP OPTIONS</p><h2 data-t="plansTitle">Choose how you want to explore.</h2></div><p data-t="plansNote">Prices and checkout are not set up yet. Choosing a plan records interest only; no payment is taken.</p></div>
+        <div class="plan-grid">
+          <article class="plan-card"><span class="plan-label" data-t="explorerLabel">FREE · OPEN</span><h3 data-t="explorer">Explorer</h3><p data-t="explorerDesc">The complete public atlas for everyone.</p><div class="plan-price" data-t="free">Free</div><ul><li data-t="atlasAccess">Map, search, and all twelve entries</li><li data-t="archiveAccess">All preserved archive works</li><li data-t="methodAccess">Comparison method and sources</li></ul><button class="plan-button secondary" type="button" data-plan="explorer" data-t="continueExplorer">Continue as Explorer</button></article>
+          <article class="plan-card featured"><span class="plan-label" data-t="memberLabel">PERSONAL RESEARCH</span><h3 data-t="member">Member</h3><p data-t="memberDesc">Keep your own reading paths.</p><div class="plan-price" data-t="soon">Pricing soon</div><ul><li data-t="everythingExplorer">Everything in Explorer</li><li data-t="savedPaths">Private saved reading paths</li><li data-t="privateAccount">Private account workspace</li></ul><button class="plan-button" type="button" data-plan="member" data-t="selectMember">Choose Member</button></article>
+          <article class="plan-card"><span class="plan-label" data-t="researchLabel">DEEPER WORKFLOW</span><h3 data-t="researcher">Researcher</h3><p data-t="researchDesc">Organize source collections and research notes.</p><div class="plan-price" data-t="soon">Pricing soon</div><ul><li data-t="everythingMember">Everything in Member</li><li data-t="collections">Private research collections</li><li data-t="researchNotes">Private collection notes</li></ul><button class="plan-button" type="button" data-plan="researcher" data-t="selectResearcher">Choose Researcher</button></article>
+        </div>
+        <p class="role-note" data-t="roleNote">Membership unlocks tools only. Editor and administrator roles are granted separately and can never be purchased.</p>
+      </div>
+    </section>
+
+    <section class="account-section wrap" id="account">
+      <div class="account-intro"><p class="eyebrow" data-t="nextStep">YOUR NEXT STEP</p><h2 data-t="accountTitle">Start with an account.</h2><p data-t="accountIntro">Create an Explorer account or sign in. Paid plan choices remain pending until checkout is connected.</p><div class="funnel-steps"><span class="current" data-t="stepExplore">Explore</span><i></i><span data-t="stepAccount">Account</span><i></i><span data-t="stepPlan">Choose a plan</span><i></i><span class="pending" data-t="stepCheckout">Checkout later</span></div></div>
+      <div class="account-card">
+        <div id="accountMessage" class="form-message" role="status" aria-live="polite" hidden></div>
+        <div id="authPanel">
+          <div class="auth-tabs" role="tablist"><button type="button" class="active" data-auth-tab="register" role="tab" aria-selected="true" data-t="createAccount">Create account</button><button type="button" data-auth-tab="login" role="tab" aria-selected="false" data-t="signIn">Sign in</button></div>
+          <form id="registerForm" class="auth-form">
+            <label><span data-t="emailLabel">Email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+            <label><span data-t="passwordLabel">Password · 12 characters minimum</span><input type="password" name="password" autocomplete="new-password" required minlength="12" maxlength="1024"></label>
+            <label><span data-t="interestLabel">I’m interested in</span><select name="plan" id="planInterest"><option value="explorer">Explorer</option><option value="member">Member</option><option value="researcher">Researcher</option></select></label>
+            <button type="submit" class="plan-button" data-t="createExplorer">Create Explorer account</button>
+            <p class="privacy-note" data-t="accountNote">We use your email to sign you in. Email verification and account recovery are not available yet. Keep your password safe.</p>
+          </form>
+          <form id="loginForm" class="auth-form" hidden>
+            <label><span data-t="emailLabel">Email</span><input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+            <label><span data-t="passwordLabelLogin">Password</span><input type="password" name="password" autocomplete="current-password" required maxlength="1024"></label>
+            <button type="submit" class="plan-button" data-t="signIn">Sign in</button>
+          </form>
+        </div>
+        <div id="memberPanel" hidden>
+          <div class="account-row"><div><p class="eyebrow" data-t="signedIn">SIGNED IN</p><h3 id="accountEmail"></h3></div><button type="button" id="signOut" class="quiet-button" data-t="signOut">Sign out</button></div>
+          <dl class="account-facts"><div><dt data-t="currentPlan">Current access</dt><dd id="currentPlanValue"></dd></div><div><dt data-t="accountRole">Account roles</dt><dd id="accountRoleValue"></dd></div></dl>
+          <div class="stripe-placeholder"><span class="placeholder-mark">↗</span><div><strong data-t="checkoutTitle">Checkout is not connected yet</strong><p data-t="checkoutText">Stripe is a future integration. Your selected plan is saved as interest only; no card details are requested and no payment is taken.</p></div></div>
+          <button type="button" id="checkoutButton" class="plan-button" data-t="continueCheckout">Continue to checkout</button>
+          <section class="private-tools"><div class="tool-heading"><h3 data-t="savedHeading">Saved reading paths</h3><span class="tool-tier" data-t="memberTier">MEMBER PLAN</span></div><p data-t="savedIntro">Save private paths through the atlas. Server access is available only with an active Member or Researcher plan.</p><form id="pathForm" class="tool-form stacked"><label><span data-t="pathTitle">Path name</span><input name="title" maxlength="120" placeholder="My reading path" required></label><label><span data-t="pathEntries">Choose atlas entries</span><select name="items" id="pathItems" multiple size="5"></select></label><button class="quiet-button" type="submit" data-t="savePath">Save path</button></form><div id="pathsResult" class="private-list"></div></section>
+          <section class="private-tools"><div class="tool-heading"><h3 data-t="researchHeading">Research collections</h3><span class="tool-tier" data-t="researchTier">RESEARCHER PLAN</span></div><p data-t="researchIntro">Organize source notes privately. Available only with an active Researcher plan.</p><form id="collectionForm" class="tool-form stacked"><label><span data-t="collectionTitle">Collection name</span><input name="title" maxlength="120" required></label><label><span data-t="collectionNotes">Notes · optional</span><textarea name="notes" maxlength="4000" rows="3"></textarea></label><button class="quiet-button" type="submit" data-t="saveCollection">Save collection</button></form><div id="collectionsResult" class="private-list"></div></section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="index.html"><span class="brand-mark">✳</span><span>WORLD MYSTICISM<br><b>ATLAS</b></span></a><p data-t="footer">The public atlas remains open to everyone.</p><a href="index.html" data-t="backAtlas">Back to atlas</a></footer>
+</body>
+</html>

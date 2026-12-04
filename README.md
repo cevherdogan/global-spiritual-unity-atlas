@@ -1,6 +1,6 @@
 # World Mysticism Atlas — Recovery Edition
 
-**Version:** 0.1.1 · **Status:** published recovery release · **Languages:** English / Turkish
+**Published version:** 0.1.1 · **Languages:** English / Turkish
 
 This is a new, source-aware index built around recovered archival HTML. The originals remain under `archive/originals/`; this release does not rewrite the user's source files in `~/github/master/v3/html3jpgs/`.
 
@@ -15,6 +15,20 @@ This is a new, source-aware index built around recovered archival HTML. The orig
 ## Preview
 
 Open `index.html` in a browser. For browsers that restrict local JSON reads, serve this directory with any static file server.
+
+## Membership implementation draft
+
+`membership.html` adds a bilingual tier comparison and signup funnel. `api/index.php` provides PHP sessions, SQLite accounts, CSRF-protected account actions, hashed passwords, base member roles, separately granted editor/admin roles, and server-enforced plan gates for private saved paths and researcher collections.
+
+The membership backend is not live yet. The public site must run on HTTPS with PHP 8.1+ and `pdo_sqlite` enabled. The API stores its database and generated app key in `~/atlas-private/`, outside `public_html/`; keep that directory private and backed up. The API denies non-HTTPS account requests outside localhost. Create accounts through the membership page. Grant editorial roles only over SSH after an account exists:
+
+```sh
+php api/cli.php assign-role account@example.com admin
+php api/cli.php assign-role account@example.com editor
+php api/cli.php revoke-role account@example.com editor
+```
+
+There is no checkout, subscription activation, email verification, password reset, email marketing, or public admin screen in this draft. Stripe is only a placeholder; plan selection records interest and never grants a paid entitlement. Member and Researcher features remain locked until a verified billing integration is added. Do not collect card details or present prices until checkout, cancellation, and privacy handling are configured.
 
 ## Release notes
 
